@@ -1,12 +1,12 @@
 {
- "bijgewerkt": "28 nov 2026",
+ "bijgewerkt": "29 nov 2026",
  "quote": {
-  "tekst": "The best way to predict the future is to invent it.",
-  "wie": "Alan Kay, computerpionier, bij Xerox PARC (1971)"
+  "tekst": "Do not let what you cannot do interfere with what you can do.",
+  "wie": "John Wooden, basketbalcoach, in zijn boek They Call Me Coach (1972)"
  },
  "aftellen": {
-  "titel": "Cardfanz Arena Oss: Winter Edition",
-  "datum": "2026-11-28"
+  "titel": "Con-NXT Bergen op Zoom",
+  "datum": "2026-12-05"
  },
  "secties": [
   {
@@ -53,11 +53,6 @@
    "id": "beurs",
    "items": [
     {
-     "datum": "2026-11-28",
-     "titel": "Cardfanz Arena Oss: Winter Edition",
-     "sub": "Oss · Frans Heesen Stadion · vanaf 11:00"
-    },
-    {
      "datum": "2026-12-05",
      "titel": "TCG-Beurs Brasschaat",
      "sub": "Brasschaat (België) · D'ouwe Kerk · vanaf 10:00"
@@ -90,12 +85,12 @@
    "id": "flareon",
    "items": [
     {
-     "titel": "Weetje: versla Flareon, word sterker",
-     "sub": "je Pokémon krijgt er 2 aanvalspunten (Attack-EV's) voor"
+     "titel": "Weetje: uit een Flareon-ei komt Eevee",
+     "sub": "Flareon zit in de eigroep Field; zijn eieren worden altijd Eevee"
     },
     {
-     "titel": "Tip: maak foto's van je Flareons",
-     "sub": "zo laat je op een beurs meteen zien wat je hebt om te ruilen"
+     "titel": "Tip: geen elastiekjes om je kaarten",
+     "sub": "die laten deukjes achter; gebruik liever een doosje of binder"
     }
    ]
   },
@@ -126,14 +121,14 @@
   }
  ],
  "kaart": {
-  "naam": "Flareon",
-  "pokemon": "flareon",
-  "set": "Prismatic Evolutions",
-  "nummer": "013/131",
-  "jaar": "2025",
-  "zeldzaamheid": "Rare",
-  "over": "Een gewone Flareon uit de Eevee-set Prismatic Evolutions. Hij bestaat ook als reverse holo met een Poké Ball- of Master Ball-patroon: verzamelaars proberen vaak alle versies te vinden.",
-  "afbeelding": "https://images.pokemontcg.io/sv8pt5/13.png"
+  "naam": "Umbreon ★",
+  "pokemon": "umbreon",
+  "set": "POP Series 5",
+  "nummer": "17/17",
+  "jaar": "2007",
+  "zeldzaamheid": "Rare Holo Star",
+  "over": "Een zeldzame 'Pokémon Star'-kaart met de shiny, goudgeringde Umbreon. Je mag er maar één Star-kaart in je deck hebben; in Japan kreeg je hem alleen via de Pokémon-fanclub.",
+  "afbeelding": "https://images.pokemontcg.io/pop5/17.png"
  },
  "gehad": {
   "quotes": [
@@ -165,7 +160,8 @@
    "I think great video games are like favorite playgrounds, places you become attached to and go back to again and again.",
    "Late is just for a little while. Suck is forever.",
    "It is possible to fly without motors, but not without knowledge and skill.",
-   "The best way to predict the future is to invent it."
+   "The best way to predict the future is to invent it.",
+   "Do not let what you cannot do interfere with what you can do."
   ],
   "weetjes": [
    "Topstuk om naar te zoeken: Flareon ex — Special Illustration Rare uit Prismatic Evolutions (146/131)",
@@ -220,7 +216,9 @@
    "Tip: maak een Flareon-checklist — Bulbapedia toont alle Flareon-kaarten: vink af welke je al hebt",
    "Weetje: Flareon leert Lava Plume — in Legends: Z-A op level 40, en Flare Blitz op level 50",
    "Weetje: versla Flareon, word sterker — je Pokémon krijgt er 2 aanvalspunten (Attack-EV's) voor",
-   "Tip: maak foto's van je Flareons — zo laat je op een beurs meteen zien wat je hebt om te ruilen"
+   "Tip: maak foto's van je Flareons — zo laat je op een beurs meteen zien wat je hebt om te ruilen",
+   "Weetje: uit een Flareon-ei komt Eevee — Flareon zit in de eigroep Field; zijn eieren worden altijd Eevee",
+   "Tip: geen elastiekjes om je kaarten — die laten deukjes achter; gebruik liever een doosje of binder"
   ],
   "kaarten": [
    "Flareon ex – Prismatic Evolutions 146/131",
@@ -250,7 +248,8 @@
    "Flareon ★ – EX Power Keepers 100/108",
    "Vaporeon ex – Prismatic Evolutions 149/131",
    "Espeon ★ – POP Series 5 16/17",
-   "Flareon – Prismatic Evolutions 013/131"
+   "Flareon – Prismatic Evolutions 013/131",
+   "Umbreon ★ – POP Series 5 17/17"
   ]
  }
 }
