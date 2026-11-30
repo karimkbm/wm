@@ -1,8 +1,8 @@
 {
- "bijgewerkt": "29 nov 2026",
+ "bijgewerkt": "30 nov 2026",
  "quote": {
-  "tekst": "So, instead of imitating someone else, I just acted like myself.",
-  "wie": "Jungwon (ENHYPEN), interview met Weverse Magazine (2024)"
+  "tekst": "His biggest advice he tells us is to always stay humble and true to who we are.",
+  "wie": "Ryul (LNGSHOT) over Jay Park, interview met EARMILK (2026)"
  },
  "aftellen": {
   "titel": "Soobin (TXT) jarig",
@@ -13,10 +13,9 @@
    "id": "nieuw",
    "items": [
     {
-     "datum": "2026-11-25",
-     "tot": "2026-11-29",
-     "titel": "Stray Kids: Japans mini-album 'SUIATSU'",
-     "sub": "hun vierde Japanse mini-album"
+     "datum": "2026-12-05",
+     "titel": "Asia Artist Awards in Kaohsiung",
+     "sub": "met TXT, Yeonjun en LNGSHOT · Taiwan"
     },
     {
      "titel": "Stray Kids: extra concerten in Seoul",
@@ -112,11 +111,11 @@
   }
  ],
  "nummer": {
-  "titel": "SHEESH",
-  "artiest": "BABYMONSTER",
-  "album": "BABYMONS7ER",
-  "jaar": "2024",
-  "over": "Titelnummer van de debuut-EP van deze YG-girlgroep: een stoer hiphop-dansnummer vol zelfvertrouwen, met opvallende pianoklanken in barokstijl."
+  "titel": "Tamed-Dashed",
+  "artiest": "ENHYPEN",
+  "album": "DIMENSION : DILEMMA",
+  "jaar": "2021",
+  "over": "Over twijfelen tussen tegenstrijdige verlangens en niet weten welke weg je moet kiezen. Titelnummer van hun allereerste studioalbum."
  },
  "gehad": {
   "quotes": [
@@ -161,7 +160,8 @@
    "We want to keep doing things our own way and establish our own signature sound.",
    "We still need to rise nine more steps to get to 10.",
    "I'd rather keep growing and let my music and performances speak for themselves.",
-   "So, instead of imitating someone else, I just acted like myself."
+   "So, instead of imitating someone else, I just acted like myself.",
+   "His biggest advice he tells us is to always stay humble and true to who we are."
   ],
   "nummers": [
    "Masterpiece – LNGSHOT",
@@ -201,7 +201,8 @@
    "SUIATSU – Stray Kids",
    "WONDERLAND – ATEEZ",
    "Chasing That Feeling – TXT (TOMORROW X TOGETHER)",
-   "SHEESH – BABYMONSTER"
+   "SHEESH – BABYMONSTER",
+   "Tamed-Dashed – ENHYPEN"
   ]
  }
 }
