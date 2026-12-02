@@ -1,8 +1,8 @@
 {
- "bijgewerkt": "1 dec 2026",
+ "bijgewerkt": "2 dec 2026",
  "quote": {
-  "tekst": "It was about creating something—anything—far bigger than yourself.",
-  "wie": "Shigeru Miyamoto, maker van Mario en Zelda, speech op GDC 2011"
+  "tekst": "Never be limited by other people's limited imaginations.",
+  "wie": "Mae Jemison, astronaut en arts, interview met de Chicago Sun-Times (1994)"
  },
  "aftellen": {
   "titel": "Con-NXT Bergen op Zoom",
@@ -85,12 +85,12 @@
    "id": "flareon",
    "items": [
     {
-     "titel": "Weetje: Flareon is een van de eerste drie",
-     "sub": "in Red & Blue kon Eevee alleen Vaporeon, Jolteon of Flareon worden"
+     "titel": "Weetje: Flareon vangt speciale klappen op",
+     "sub": "zijn Sp. Def is 110, maar zijn gewone Defense maar 60"
     },
     {
-     "titel": "Tip: leer de staat-termen",
-     "sub": "Near Mint = bijna perfect, Played = zichtbare slijtage"
+     "titel": "Tip: zoek het 1st Edition-stempel",
+     "sub": "op oude Jungle-kaarten staat het links onder de afbeelding"
     }
    ]
   },
@@ -121,14 +121,14 @@
   }
  ],
  "kaart": {
-  "naam": "Glaceon VMAX",
-  "pokemon": "glaceon",
+  "naam": "Jolteon VMAX",
+  "pokemon": "jolteon",
   "set": "Evolving Skies",
-  "nummer": "209/203",
+  "nummer": "051/203",
   "jaar": "2021",
-  "zeldzaamheid": "Secret Rare (Alternate Art)",
-  "over": "Een alternate art van illustrator kirisAki. Evolving Skies staat bij verzamelaars bekend om zijn vele Eeveelution-kaarten met zo'n speciale, grote illustratie.",
-  "afbeelding": "https://images.pokemontcg.io/swsh7/209.png"
+  "zeldzaamheid": "Rare Holo VMAX",
+  "over": "Een VMAX-kaart met 300 HP uit Evolving Skies, de set vol Eeveelutions. Met Max Thunder Rumble raakt Jolteon ook een beschadigde Pokémon op de bank.",
+  "afbeelding": "https://images.pokemontcg.io/swsh7/51.png"
  },
  "gehad": {
   "quotes": [
@@ -162,7 +162,8 @@
    "It is possible to fly without motors, but not without knowledge and skill.",
    "The best way to predict the future is to invent it.",
    "Do not let what you cannot do interfere with what you can do.",
-   "It was about creating something—anything—far bigger than yourself."
+   "It was about creating something—anything—far bigger than yourself.",
+   "Never be limited by other people's limited imaginations."
   ],
   "weetjes": [
    "Topstuk om naar te zoeken: Flareon ex — Special Illustration Rare uit Prismatic Evolutions (146/131)",
@@ -221,7 +222,9 @@
    "Weetje: uit een Flareon-ei komt Eevee — Flareon zit in de eigroep Field; zijn eieren worden altijd Eevee",
    "Tip: geen elastiekjes om je kaarten — die laten deukjes achter; gebruik liever een doosje of binder",
    "Weetje: Flareon is een van de eerste drie — in Red & Blue kon Eevee alleen Vaporeon, Jolteon of Flareon worden",
-   "Tip: leer de staat-termen — Near Mint = bijna perfect, Played = zichtbare slijtage"
+   "Tip: leer de staat-termen — Near Mint = bijna perfect, Played = zichtbare slijtage",
+   "Weetje: Flareon vangt speciale klappen op — zijn Sp. Def is 110, maar zijn gewone Defense maar 60",
+   "Tip: zoek het 1st Edition-stempel — op oude Jungle-kaarten staat het links onder de afbeelding"
   ],
   "kaarten": [
    "Flareon ex – Prismatic Evolutions 146/131",
@@ -253,7 +256,8 @@
    "Espeon ★ – POP Series 5 16/17",
    "Flareon – Prismatic Evolutions 013/131",
    "Umbreon ★ – POP Series 5 17/17",
-   "Glaceon VMAX – Evolving Skies 209/203"
+   "Glaceon VMAX – Evolving Skies 209/203",
+   "Jolteon VMAX – Evolving Skies 051/203"
   ]
  }
 }
