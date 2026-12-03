@@ -1,8 +1,8 @@
 {
- "bijgewerkt": "2 dec 2026",
+ "bijgewerkt": "3 dec 2026",
  "quote": {
-  "tekst": "Never be limited by other people's limited imaginations.",
-  "wie": "Mae Jemison, astronaut en arts, interview met de Chicago Sun-Times (1994)"
+  "tekst": "I can accept failure. Everyone fails at something. But I can't accept not trying.",
+  "wie": "Michael Jordan, basketballegende, in zijn boek 'I Can't Accept Not Trying' (1994)"
  },
  "aftellen": {
   "titel": "Con-NXT Bergen op Zoom",
@@ -70,14 +70,20 @@
      "sub": "Turnhout (België) · Futur · za 9:00, zo 10:00"
     },
     {
+     "datum": "2026-12-19",
+     "titel": "Pokémon Beurs Etten-Leur",
+     "sub": "Etten-Leur · De Grauwe Polder · 10:00–16:00"
+    },
+    {
      "datum": "2026-12-20",
      "titel": "Antwerp Card Fest Kersteditie",
      "sub": "Ranst (België) · GC Den Boomgaard · vanaf 10:00"
     },
     {
-     "datum": "2026-12-26",
-     "titel": "Xclusive Collectors Kerstbeurs",
-     "sub": "Rosmalen · Autotron · 10:00–16:00"
+     "datum": "2027-01-02",
+     "tot": "2027-01-03",
+     "titel": "Flanders Card Expo",
+     "sub": "Hulshout (België) · Sportbar Hulshout"
     }
    ]
   },
@@ -85,12 +91,12 @@
    "id": "flareon",
    "items": [
     {
-     "titel": "Weetje: Flareon vangt speciale klappen op",
-     "sub": "zijn Sp. Def is 110, maar zijn gewone Defense maar 60"
+     "titel": "Weetje: Flareon kan niet zwemmen",
+     "sub": "in Scarlet & Violet staat hij als enige Eeveelution op een plankje"
     },
     {
-     "titel": "Tip: zoek het 1st Edition-stempel",
-     "sub": "op oude Jungle-kaarten staat het links onder de afbeelding"
+     "titel": "Tip: houd een ruillijstje bij",
+     "sub": "schrijf op wat je gaf en kreeg, zo weet je altijd wat je hebt"
     }
    ]
   },
@@ -98,37 +104,39 @@
    "id": "gaming",
    "items": [
     {
+     "datum": "2026-12-08",
+     "tot": "2026-12-12",
+     "titel": "Teardown Rally: gratis racemodus",
+     "sub": "gratis update vanaf 8 dec, 14:00 · races, cups en sabotage"
+    },
+    {
      "datum": "2026-12-10",
      "tot": "2026-12-14",
      "titel": "s&box wordt gratis",
      "sub": "Facepunch: vanaf 10 dec free-to-play op Steam"
     },
     {
-     "titel": "Teardown Rally komt eraan",
-     "sub": "gratis racemodus, volgens de trailer vanaf 8 dec op Steam"
-    },
-    {
-     "titel": "GTA 6: nog geen pc-versie",
-     "sub": "uit op PS5 en Xbox; Rockstar noemde nog geen pc-datum"
-    },
-    {
      "datum": "2026-12-17",
      "tot": "2027-01-04",
      "titel": "Steam Winter Sale",
      "sub": "17 dec t/m 4 jan, vanaf 19:00 · bevestigd door Valve"
+    },
+    {
+     "titel": "GTA 6: nog geen pc-versie",
+     "sub": "uit op PS5 en Xbox; Rockstar noemde nog geen pc-datum"
     }
    ]
   }
  ],
  "kaart": {
-  "naam": "Jolteon VMAX",
-  "pokemon": "jolteon",
-  "set": "Evolving Skies",
-  "nummer": "051/203",
-  "jaar": "2021",
-  "zeldzaamheid": "Rare Holo VMAX",
-  "over": "Een VMAX-kaart met 300 HP uit Evolving Skies, de set vol Eeveelutions. Met Max Thunder Rumble raakt Jolteon ook een beschadigde Pokémon op de bank.",
-  "afbeelding": "https://images.pokemontcg.io/swsh7/51.png"
+  "naam": "Dark Flareon",
+  "pokemon": "flareon",
+  "set": "Team Rocket",
+  "nummer": "35/82",
+  "jaar": "2000",
+  "zeldzaamheid": "Uncommon",
+  "over": "Uit Team Rocket, de eerste set met 'Dark'-Pokémon: Pokémon van Team Rocket met een gemenere blik. Getekend door Mitsuhiro Arita, die ook veel oude kaarten maakte.",
+  "afbeelding": "https://images.pokemontcg.io/base5/35.png"
  },
  "gehad": {
   "quotes": [
@@ -163,7 +171,8 @@
    "The best way to predict the future is to invent it.",
    "Do not let what you cannot do interfere with what you can do.",
    "It was about creating something—anything—far bigger than yourself.",
-   "Never be limited by other people's limited imaginations."
+   "Never be limited by other people's limited imaginations.",
+   "I can accept failure. Everyone fails at something. But I can't accept not trying."
   ],
   "weetjes": [
    "Topstuk om naar te zoeken: Flareon ex — Special Illustration Rare uit Prismatic Evolutions (146/131)",
@@ -224,7 +233,9 @@
    "Weetje: Flareon is een van de eerste drie — in Red & Blue kon Eevee alleen Vaporeon, Jolteon of Flareon worden",
    "Tip: leer de staat-termen — Near Mint = bijna perfect, Played = zichtbare slijtage",
    "Weetje: Flareon vangt speciale klappen op — zijn Sp. Def is 110, maar zijn gewone Defense maar 60",
-   "Tip: zoek het 1st Edition-stempel — op oude Jungle-kaarten staat het links onder de afbeelding"
+   "Tip: zoek het 1st Edition-stempel — op oude Jungle-kaarten staat het links onder de afbeelding",
+   "Weetje: Flareon kan niet zwemmen — in Scarlet & Violet staat hij als enige Eeveelution op een plankje",
+   "Tip: houd een ruillijstje bij — schrijf op wat je gaf en kreeg, zo weet je altijd wat je hebt"
   ],
   "kaarten": [
    "Flareon ex – Prismatic Evolutions 146/131",
@@ -257,7 +268,8 @@
    "Flareon – Prismatic Evolutions 013/131",
    "Umbreon ★ – POP Series 5 17/17",
    "Glaceon VMAX – Evolving Skies 209/203",
-   "Jolteon VMAX – Evolving Skies 051/203"
+   "Jolteon VMAX – Evolving Skies 051/203",
+   "Dark Flareon – Team Rocket 35/82"
   ]
  }
 }

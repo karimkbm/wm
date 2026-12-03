@@ -1,8 +1,8 @@
 {
- "bijgewerkt": "2 dec 2026",
+ "bijgewerkt": "3 dec 2026",
  "quote": {
-  "tekst": "The dream that we all have together hasn't changed at all.",
-  "wie": "Bang Chan (Stray Kids), interview met Rolling Stone UK"
+  "tekst": "Even though it wasn't a huge outdoor stage, it made me realize that we can create our own stage wherever we are.",
+  "wie": "Soobin (TXT), interview met V Magazine (2026)"
  },
  "aftellen": {
   "titel": "Soobin (TXT) jarig",
@@ -12,6 +12,12 @@
   {
    "id": "nieuw",
    "items": [
+    {
+     "datum": "2026-12-01",
+     "tot": "2026-12-05",
+     "titel": "Seungmin (Stray Kids): 'FOR.EVER' is uit",
+     "sub": "eigen single binnen het project SKZ-PLAYER"
+    },
     {
      "datum": "2026-12-05",
      "titel": "Asia Artist Awards in Kaohsiung",
@@ -67,12 +73,6 @@
    "id": "tour",
    "items": [
     {
-     "datum": "2026-12-01",
-     "tot": "2026-12-02",
-     "titel": "ENHYPEN · Tokyo Dome",
-     "sub": "Japan"
-    },
-    {
      "datum": "2026-12-05",
      "titel": "Stray Kids · Hongkong",
      "sub": "Kai Tak Stadium"
@@ -86,6 +86,12 @@
      "datum": "2026-12-12",
      "titel": "Stray Kids · Taipei",
      "sub": "Taiwan, Taipei Dome"
+    },
+    {
+     "datum": "2026-12-19",
+     "tot": "2026-12-20",
+     "titel": "TXT · Fukuoka",
+     "sub": "Japan, STEAL THE WIND"
     }
    ]
   },
@@ -106,16 +112,21 @@
      "datum": "2026-12-09",
      "titel": "Ni-ki",
      "sub": "ENHYPEN"
+    },
+    {
+     "datum": "2027-01-21",
+     "titel": "Ohyul",
+     "sub": "LNGSHOT"
     }
    ]
   }
  ],
  "nummer": {
-  "titel": "S-Class (특)",
-  "artiest": "Stray Kids",
-  "album": "★★★★★ (5-STAR)",
+  "titel": "Queencard (퀸카)",
+  "artiest": "(G)I-DLE (nu i-dle)",
+  "album": "I feel",
   "jaar": "2023",
-  "over": "Een zelfverzekerd nummer: Stray Kids zien zichzelf als de meest bijzondere ster en durven steeds iets nieuws te proberen. Hiphop met een stuk in 90s-stijl; won een MTV VMA."
+  "over": "Een vrolijk nummer over van jezelf houden: volgens leider Soyeon ben je mooi als je jezelf waardeert, ook als je jezelf met anderen vergelijkt. Girlgroup van CUBE."
  },
  "gehad": {
   "quotes": [
@@ -163,7 +174,8 @@
    "So, instead of imitating someone else, I just acted like myself.",
    "His biggest advice he tells us is to always stay humble and true to who we are.",
    "I wanted to give out the amount of love that I receive from my fans.",
-   "The dream that we all have together hasn't changed at all."
+   "The dream that we all have together hasn't changed at all.",
+   "Even though it wasn't a huge outdoor stage, it made me realize that we can create our own stage wherever we are."
   ],
   "nummers": [
    "Masterpiece – LNGSHOT",
@@ -206,7 +218,8 @@
    "SHEESH – BABYMONSTER",
    "Tamed-Dashed – ENHYPEN",
    "Kick It – NCT 127",
-   "S-Class – Stray Kids"
+   "S-Class – Stray Kids",
+   "Queencard – (G)I-DLE"
   ]
  }
 }
