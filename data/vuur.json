@@ -1,8 +1,8 @@
 {
- "bijgewerkt": "3 dec 2026",
+ "bijgewerkt": "4 dec 2026",
  "quote": {
-  "tekst": "I can accept failure. Everyone fails at something. But I can't accept not trying.",
-  "wie": "Michael Jordan, basketballegende, in zijn boek 'I Can't Accept Not Trying' (1994)"
+  "tekst": "If I have seen further it is by standing on the shoulders of Giants.",
+  "wie": "Isaac Newton, natuurkundige, in een brief aan Robert Hooke (1676)"
  },
  "aftellen": {
   "titel": "Con-NXT Bergen op Zoom",
@@ -91,12 +91,12 @@
    "id": "flareon",
    "items": [
     {
-     "titel": "Weetje: Flareon kan niet zwemmen",
-     "sub": "in Scarlet & Violet staat hij als enige Eeveelution op een plankje"
+     "titel": "Weetje: Flareon heet in Duitsland Flamara",
+     "sub": "en in Frankrijk heet hij Pyroli"
     },
     {
-     "titel": "Tip: houd een ruillijstje bij",
-     "sub": "schrijf op wat je gaf en kreeg, zo weet je altijd wat je hebt"
+     "titel": "Tip: bewaar de codekaartjes",
+     "sub": "uit boosters: inwisselen in Pokémon TCG Live voor digitale kaarten"
     }
    ]
   },
@@ -129,14 +129,14 @@
   }
  ],
  "kaart": {
-  "naam": "Dark Flareon",
-  "pokemon": "flareon",
-  "set": "Team Rocket",
-  "nummer": "35/82",
-  "jaar": "2000",
-  "zeldzaamheid": "Uncommon",
-  "over": "Uit Team Rocket, de eerste set met 'Dark'-Pokémon: Pokémon van Team Rocket met een gemenere blik. Getekend door Mitsuhiro Arita, die ook veel oude kaarten maakte.",
-  "afbeelding": "https://images.pokemontcg.io/base5/35.png"
+  "naam": "Leafeon ex",
+  "pokemon": "leafeon",
+  "set": "Prismatic Evolutions",
+  "nummer": "144/131",
+  "jaar": "2025",
+  "zeldzaamheid": "Special Illustration Rare",
+  "over": "Een van de felbegeerde illustratiekaarten uit Prismatic Evolutions, de set vol Eeveelutions. Getekend door Jiro Sasumo; met de aanval Moss Agate geneest hij ook je Pokémon op de bank.",
+  "afbeelding": "https://images.pokemontcg.io/sv8pt5/144.png"
  },
  "gehad": {
   "quotes": [
@@ -172,7 +172,8 @@
    "Do not let what you cannot do interfere with what you can do.",
    "It was about creating something—anything—far bigger than yourself.",
    "Never be limited by other people's limited imaginations.",
-   "I can accept failure. Everyone fails at something. But I can't accept not trying."
+   "I can accept failure. Everyone fails at something. But I can't accept not trying.",
+   "If I have seen further it is by standing on the shoulders of Giants."
   ],
   "weetjes": [
    "Topstuk om naar te zoeken: Flareon ex — Special Illustration Rare uit Prismatic Evolutions (146/131)",
@@ -235,7 +236,9 @@
    "Weetje: Flareon vangt speciale klappen op — zijn Sp. Def is 110, maar zijn gewone Defense maar 60",
    "Tip: zoek het 1st Edition-stempel — op oude Jungle-kaarten staat het links onder de afbeelding",
    "Weetje: Flareon kan niet zwemmen — in Scarlet & Violet staat hij als enige Eeveelution op een plankje",
-   "Tip: houd een ruillijstje bij — schrijf op wat je gaf en kreeg, zo weet je altijd wat je hebt"
+   "Tip: houd een ruillijstje bij — schrijf op wat je gaf en kreeg, zo weet je altijd wat je hebt",
+   "Weetje: Flareon heet in Duitsland Flamara — en in Frankrijk heet hij Pyroli",
+   "Tip: bewaar de codekaartjes — uit boosters: inwisselen in Pokémon TCG Live voor digitale kaarten"
   ],
   "kaarten": [
    "Flareon ex – Prismatic Evolutions 146/131",
@@ -269,7 +272,8 @@
    "Umbreon ★ – POP Series 5 17/17",
    "Glaceon VMAX – Evolving Skies 209/203",
    "Jolteon VMAX – Evolving Skies 051/203",
-   "Dark Flareon – Team Rocket 35/82"
+   "Dark Flareon – Team Rocket 35/82",
+   "Leafeon ex – Prismatic Evolutions 144/131"
   ]
  }
 }
