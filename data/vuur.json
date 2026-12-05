@@ -1,8 +1,8 @@
 {
- "bijgewerkt": "4 dec 2026",
+ "bijgewerkt": "5 dec 2026",
  "quote": {
-  "tekst": "If I have seen further it is by standing on the shoulders of Giants.",
-  "wie": "Isaac Newton, natuurkundige, in een brief aan Robert Hooke (1676)"
+  "tekst": "One child, one teacher, one book, and one pen can change the world.",
+  "wie": "Malala Yousafzai, toespraak bij de Verenigde Naties (2013)"
  },
  "aftellen": {
   "titel": "Con-NXT Bergen op Zoom",
@@ -91,12 +91,12 @@
    "id": "flareon",
    "items": [
     {
-     "titel": "Weetje: Flareon heet in Duitsland Flamara",
-     "sub": "en in Frankrijk heet hij Pyroli"
+     "titel": "Tip: probeer een magnetische kaarthouder",
+     "sub": "een stevig 'one-touch'-doosje: zo zet je je mooiste Flareon rechtop neer"
     },
     {
-     "titel": "Tip: bewaar de codekaartjes",
-     "sub": "uit boosters: inwisselen in Pokémon TCG Live voor digitale kaarten"
+     "titel": "Weetje: Eevee kan Gigantamaxen, Flareon niet",
+     "sub": "in Sword & Shield kan Flareon wel Dynamaxen, maar heeft hij geen eigen Gigantamax-vorm"
     }
    ]
   },
@@ -129,14 +129,14 @@
   }
  ],
  "kaart": {
-  "naam": "Leafeon ex",
-  "pokemon": "leafeon",
+  "naam": "Umbreon ex",
+  "pokemon": "umbreon",
   "set": "Prismatic Evolutions",
-  "nummer": "144/131",
+  "nummer": "161/131",
   "jaar": "2025",
   "zeldzaamheid": "Special Illustration Rare",
-  "over": "Een van de felbegeerde illustratiekaarten uit Prismatic Evolutions, de set vol Eeveelutions. Getekend door Jiro Sasumo; met de aanval Moss Agate geneest hij ook je Pokémon op de bank.",
-  "afbeelding": "https://images.pokemontcg.io/sv8pt5/144.png"
+  "over": "De bekendste en meest gezochte kaart uit Prismatic Evolutions, getekend door Nanaco Yashiro. Met de aanval Onyx gooit Umbreon al zijn energie weg en pakt hij meteen een prijskaart.",
+  "afbeelding": "https://images.pokemontcg.io/sv8pt5/161.png"
  },
  "gehad": {
   "quotes": [
@@ -173,7 +173,8 @@
    "It was about creating something—anything—far bigger than yourself.",
    "Never be limited by other people's limited imaginations.",
    "I can accept failure. Everyone fails at something. But I can't accept not trying.",
-   "If I have seen further it is by standing on the shoulders of Giants."
+   "If I have seen further it is by standing on the shoulders of Giants.",
+   "One child, one teacher, one book, and one pen can change the world."
   ],
   "weetjes": [
    "Topstuk om naar te zoeken: Flareon ex — Special Illustration Rare uit Prismatic Evolutions (146/131)",
@@ -238,7 +239,9 @@
    "Weetje: Flareon kan niet zwemmen — in Scarlet & Violet staat hij als enige Eeveelution op een plankje",
    "Tip: houd een ruillijstje bij — schrijf op wat je gaf en kreeg, zo weet je altijd wat je hebt",
    "Weetje: Flareon heet in Duitsland Flamara — en in Frankrijk heet hij Pyroli",
-   "Tip: bewaar de codekaartjes — uit boosters: inwisselen in Pokémon TCG Live voor digitale kaarten"
+   "Tip: bewaar de codekaartjes — uit boosters: inwisselen in Pokémon TCG Live voor digitale kaarten",
+   "Tip: probeer een magnetische kaarthouder — een stevig 'one-touch'-doosje: zo zet je je mooiste Flareon rechtop neer",
+   "Weetje: Eevee kan Gigantamaxen, Flareon niet — in Sword & Shield kan Flareon wel Dynamaxen, maar heeft hij geen eigen Gigantamax-vorm"
   ],
   "kaarten": [
    "Flareon ex – Prismatic Evolutions 146/131",
@@ -273,7 +276,8 @@
    "Glaceon VMAX – Evolving Skies 209/203",
    "Jolteon VMAX – Evolving Skies 051/203",
    "Dark Flareon – Team Rocket 35/82",
-   "Leafeon ex – Prismatic Evolutions 144/131"
+   "Leafeon ex – Prismatic Evolutions 144/131",
+   "Umbreon ex – Prismatic Evolutions 161/131"
   ]
  }
 }
