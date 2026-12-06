@@ -1,28 +1,17 @@
 {
- "bijgewerkt": "5 dec 2026",
+ "bijgewerkt": "6 dec 2026",
  "quote": {
-  "tekst": "Everyone reaches their goals at a different pace, so I just hope they keep working hard and stay in it for the long run.",
-  "wie": "Woojin (LNGSHOT), interview met Bandwagon (2026)"
+  "tekst": "We are on our way to looking for our own answers in being artists and as individuals.",
+  "wie": "Jungwon (ENHYPEN), interview met Rolling Stone Australia (2022)"
  },
  "aftellen": {
-  "titel": "Soobin (TXT) jarig",
-  "datum": "2026-12-05"
+  "titel": "Sunghoon (ENHYPEN) jarig",
+  "datum": "2026-12-08"
  },
  "secties": [
   {
    "id": "nieuw",
    "items": [
-    {
-     "datum": "2026-12-01",
-     "tot": "2026-12-05",
-     "titel": "Seungmin (Stray Kids): 'FOR.EVER' is uit",
-     "sub": "eigen single binnen het project SKZ-PLAYER"
-    },
-    {
-     "datum": "2026-12-05",
-     "titel": "Asia Artist Awards in Kaohsiung",
-     "sub": "met TXT, Yeonjun en LNGSHOT · Taiwan"
-    },
     {
      "titel": "Stray Kids: extra concerten in Seoul",
      "sub": "1 en 2 jan 2027 in Gocheok Sky Dome, onderdeel van RUN IT"
@@ -73,11 +62,6 @@
    "id": "tour",
    "items": [
     {
-     "datum": "2026-12-05",
-     "titel": "Stray Kids · Hongkong",
-     "sub": "Kai Tak Stadium"
-    },
-    {
      "datum": "2026-12-11",
      "titel": "TXT · New York",
      "sub": "VS, iHeartRadio Jingle Ball"
@@ -99,11 +83,6 @@
    "id": "jarig",
    "items": [
     {
-     "datum": "2026-12-05",
-     "titel": "Soobin",
-     "sub": "TXT"
-    },
-    {
      "datum": "2026-12-08",
      "titel": "Sunghoon",
      "sub": "ENHYPEN"
@@ -122,11 +101,11 @@
   }
  ],
  "nummer": {
-  "titel": "What You Want",
-  "artiest": "CORTIS",
-  "album": "COLOR OUTSIDE THE LINES (EP)",
-  "jaar": "2025",
-  "over": "Debuutnummer van CORTIS, de rookie-boyband uit 2025 van BIGHIT (het label van TXT). Een rockachtig nummer over hun ambitie en onbevreesd je eigen weg gaan; de leden maakten zelf mee aan de EP."
+  "titel": "Chk Chk Boom",
+  "artiest": "Stray Kids",
+  "album": "ATE (EP)",
+  "jaar": "2024",
+  "over": "Een zelfverzekerd nummer over vol gas gaan voor je doel en laten zien wat je kunt. Gemaakt door 3RACHA (Bang Chan, Changbin en Han), met Latijns-Amerikaanse hiphopritmes."
  },
  "gehad": {
   "quotes": [
@@ -177,7 +156,8 @@
    "The dream that we all have together hasn't changed at all.",
    "Even though it wasn't a huge outdoor stage, it made me realize that we can create our own stage wherever we are.",
    "The great thing about practising is that there's a sense of pride when you face a wall and overcome it.",
-   "Everyone reaches their goals at a different pace, so I just hope they keep working hard and stay in it for the long run."
+   "Everyone reaches their goals at a different pace, so I just hope they keep working hard and stay in it for the long run.",
+   "We are on our way to looking for our own answers in being artists and as individuals."
   ],
   "nummers": [
    "Masterpiece – LNGSHOT",
@@ -223,7 +203,8 @@
    "S-Class – Stray Kids",
    "Queencard – (G)I-DLE",
    "FOR.EVER – Seungmin (Stray Kids)",
-   "What You Want – CORTIS"
+   "What You Want – CORTIS",
+   "Chk Chk Boom – Stray Kids"
   ]
  }
 }

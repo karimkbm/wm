@@ -1,12 +1,12 @@
 {
- "bijgewerkt": "5 dec 2026",
+ "bijgewerkt": "6 dec 2026",
  "quote": {
   "tekst": "One child, one teacher, one book, and one pen can change the world.",
   "wie": "Malala Yousafzai, toespraak bij de Verenigde Naties (2013)"
  },
  "aftellen": {
-  "titel": "Con-NXT Bergen op Zoom",
-  "datum": "2026-12-05"
+  "titel": "Teardown Rally: gratis racemodus",
+  "datum": "2026-12-08"
  },
  "secties": [
   {
@@ -52,11 +52,6 @@
   {
    "id": "beurs",
    "items": [
-    {
-     "datum": "2026-12-05",
-     "titel": "TCG-Beurs Brasschaat",
-     "sub": "Brasschaat (België) · D'ouwe Kerk · vanaf 10:00"
-    },
     {
      "datum": "2026-12-05",
      "tot": "2026-12-06",
