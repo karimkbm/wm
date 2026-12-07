@@ -1,8 +1,8 @@
 {
- "bijgewerkt": "6 dec 2026",
+ "bijgewerkt": "7 dec 2026",
  "quote": {
-  "tekst": "We are on our way to looking for our own answers in being artists and as individuals.",
-  "wie": "Jungwon (ENHYPEN), interview met Rolling Stone Australia (2022)"
+  "tekst": "The amount of joy I derive from doing this is way higher than the amount of difficulty.",
+  "wie": "Soobin (TXT), interview met Weverse Magazine (2024)"
  },
  "aftellen": {
   "titel": "Sunghoon (ENHYPEN) jarig",
@@ -25,6 +25,14 @@
      "tot": "2026-12-25",
      "titel": "SBS Gayo Daejeon",
      "sub": "TXT, Yeonjun (ook presentator), Stray Kids en EVAN"
+    },
+    {
+     "titel": "Lee Know: soloalbum begin 2027",
+     "sub": "het Stray Kids-lid brengt een eigen album uit en ontmoet fans"
+    },
+    {
+     "titel": "ENHYPEN op festival Mad Cool 2027",
+     "sub": "9 juli 2027 in Madrid, Spanje"
     }
    ]
   },
@@ -76,6 +84,12 @@
      "tot": "2026-12-20",
      "titel": "TXT · Fukuoka",
      "sub": "Japan, STEAL THE WIND"
+    },
+    {
+     "datum": "2026-12-26",
+     "tot": "2026-12-27",
+     "titel": "ENHYPEN · Nagoya",
+     "sub": "Japan, Vantelin Dome Nagoya"
     }
    ]
   },
@@ -96,16 +110,21 @@
      "datum": "2027-01-21",
      "titel": "Ohyul",
      "sub": "LNGSHOT"
+    },
+    {
+     "datum": "2027-02-05",
+     "titel": "Taehyun",
+     "sub": "TXT"
     }
    ]
   }
  ],
  "nummer": {
-  "titel": "Chk Chk Boom",
-  "artiest": "Stray Kids",
-  "album": "ATE (EP)",
-  "jaar": "2024",
-  "over": "Een zelfverzekerd nummer over vol gas gaan voor je doel en laten zien wat je kunt. Gemaakt door 3RACHA (Bang Chan, Changbin en Han), met Latijns-Amerikaanse hiphopritmes."
+  "titel": "WA DA DA",
+  "artiest": "Kep1er",
+  "album": "FIRST IMPACT (EP)",
+  "jaar": "2022",
+  "over": "Debuut van Kep1er, girlgroup uit de talentenshow Girls Planet 999 (2021). Het gaat over de droom om de top te bereiken en fans te bedanken voor hun steun."
  },
  "gehad": {
   "quotes": [
@@ -157,7 +176,8 @@
    "Even though it wasn't a huge outdoor stage, it made me realize that we can create our own stage wherever we are.",
    "The great thing about practising is that there's a sense of pride when you face a wall and overcome it.",
    "Everyone reaches their goals at a different pace, so I just hope they keep working hard and stay in it for the long run.",
-   "We are on our way to looking for our own answers in being artists and as individuals."
+   "We are on our way to looking for our own answers in being artists and as individuals.",
+   "The amount of joy I derive from doing this is way higher than the amount of difficulty."
   ],
   "nummers": [
    "Masterpiece – LNGSHOT",
@@ -204,7 +224,8 @@
    "Queencard – (G)I-DLE",
    "FOR.EVER – Seungmin (Stray Kids)",
    "What You Want – CORTIS",
-   "Chk Chk Boom – Stray Kids"
+   "Chk Chk Boom – Stray Kids",
+   "WA DA DA – Kep1er"
   ]
  }
 }

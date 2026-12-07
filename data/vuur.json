@@ -1,8 +1,8 @@
 {
- "bijgewerkt": "6 dec 2026",
+ "bijgewerkt": "7 dec 2026",
  "quote": {
-  "tekst": "One child, one teacher, one book, and one pen can change the world.",
-  "wie": "Malala Yousafzai, toespraak bij de Verenigde Naties (2013)"
+  "tekst": "It is our choices, Harry, that show what we truly are, far more than our abilities.",
+  "wie": "Perkamentus in 'Harry Potter en de Geheime Kamer' van J.K. Rowling (1998)"
  },
  "aftellen": {
   "titel": "Teardown Rally: gratis racemodus",
@@ -25,10 +25,10 @@
      "sub": "met Sylveon ex of Greninja ex"
     },
     {
-     "datum": "2026-12-04",
-     "tot": "2026-12-08",
-     "titel": "Unova Heavy Hitters Premium Collection",
-     "sub": "luxe box met Pokémon uit de Unova-regio"
+     "datum": "2026-12-11",
+     "tot": "2026-12-15",
+     "titel": "Mega Greninja ex League Battle Deck",
+     "sub": "kant-en-klaar deck om mee te spelen"
     },
     {
      "datum": "2027-01-23",
@@ -52,12 +52,6 @@
   {
    "id": "beurs",
    "items": [
-    {
-     "datum": "2026-12-05",
-     "tot": "2026-12-06",
-     "titel": "Con-NXT Bergen op Zoom",
-     "sub": "Bergen op Zoom · House of Marqeez · vanaf 10:00"
-    },
     {
      "datum": "2026-12-12",
      "tot": "2026-12-13",
@@ -86,18 +80,24 @@
    "id": "flareon",
    "items": [
     {
-     "titel": "Tip: probeer een magnetische kaarthouder",
-     "sub": "een stevig 'one-touch'-doosje: zo zet je je mooiste Flareon rechtop neer"
+     "titel": "Weetje: Flareon met Superpower in Pokémon GO",
+     "sub": "wie Eevee evolueerde op Community Day (aug 2021), kreeg Flareon met Superpower"
     },
     {
-     "titel": "Weetje: Eevee kan Gigantamaxen, Flareon niet",
-     "sub": "in Sword & Shield kan Flareon wel Dynamaxen, maar heeft hij geen eigen Gigantamax-vorm"
+     "titel": "Tip: zet je verzamelmap rechtop in de kast",
+     "sub": "plat met spullen erbovenop drukt je kaarten krom"
     }
    ]
   },
   {
    "id": "gaming",
    "items": [
+    {
+     "datum": "2026-12-03",
+     "tot": "2026-12-07",
+     "titel": "Garry's Mod: decemberpatch",
+     "sub": "64-bit is nu standaard, plus fixes voor crashes"
+    },
     {
      "datum": "2026-12-08",
      "tot": "2026-12-12",
@@ -124,14 +124,14 @@
   }
  ],
  "kaart": {
-  "naam": "Umbreon ex",
-  "pokemon": "umbreon",
-  "set": "Prismatic Evolutions",
-  "nummer": "161/131",
-  "jaar": "2025",
-  "zeldzaamheid": "Special Illustration Rare",
-  "over": "De bekendste en meest gezochte kaart uit Prismatic Evolutions, getekend door Nanaco Yashiro. Met de aanval Onyx gooit Umbreon al zijn energie weg en pakt hij meteen een prijskaart.",
-  "afbeelding": "https://images.pokemontcg.io/sv8pt5/161.png"
+  "naam": "Flareon-EX",
+  "pokemon": "flareon",
+  "set": "Generations",
+  "nummer": "RC28/RC32",
+  "jaar": "2016",
+  "zeldzaamheid": "Ultra Rare (full art)",
+  "over": "Een full art uit de Radiant Collection, het extra glimmende deel van Generations: de jubileumset voor 20 jaar Pokémon. Getekend door kirisAki.",
+  "afbeelding": "https://images.pokemontcg.io/g1/RC28.png"
  },
  "gehad": {
   "quotes": [
@@ -169,7 +169,8 @@
    "Never be limited by other people's limited imaginations.",
    "I can accept failure. Everyone fails at something. But I can't accept not trying.",
    "If I have seen further it is by standing on the shoulders of Giants.",
-   "One child, one teacher, one book, and one pen can change the world."
+   "One child, one teacher, one book, and one pen can change the world.",
+   "It is our choices, Harry, that show what we truly are, far more than our abilities."
   ],
   "weetjes": [
    "Topstuk om naar te zoeken: Flareon ex — Special Illustration Rare uit Prismatic Evolutions (146/131)",
@@ -236,7 +237,9 @@
    "Weetje: Flareon heet in Duitsland Flamara — en in Frankrijk heet hij Pyroli",
    "Tip: bewaar de codekaartjes — uit boosters: inwisselen in Pokémon TCG Live voor digitale kaarten",
    "Tip: probeer een magnetische kaarthouder — een stevig 'one-touch'-doosje: zo zet je je mooiste Flareon rechtop neer",
-   "Weetje: Eevee kan Gigantamaxen, Flareon niet — in Sword & Shield kan Flareon wel Dynamaxen, maar heeft hij geen eigen Gigantamax-vorm"
+   "Weetje: Eevee kan Gigantamaxen, Flareon niet — in Sword & Shield kan Flareon wel Dynamaxen, maar heeft hij geen eigen Gigantamax-vorm",
+   "Weetje: Flareon met Superpower in Pokémon GO — wie Eevee evolueerde op Community Day (aug 2021), kreeg Flareon met Superpower",
+   "Tip: zet je verzamelmap rechtop in de kast — plat met spullen erbovenop drukt je kaarten krom"
   ],
   "kaarten": [
    "Flareon ex – Prismatic Evolutions 146/131",
@@ -272,7 +275,8 @@
    "Jolteon VMAX – Evolving Skies 051/203",
    "Dark Flareon – Team Rocket 35/82",
    "Leafeon ex – Prismatic Evolutions 144/131",
-   "Umbreon ex – Prismatic Evolutions 161/131"
+   "Umbreon ex – Prismatic Evolutions 161/131",
+   "Flareon-EX – Generations RC28/RC32"
   ]
  }
 }
