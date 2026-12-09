@@ -1,29 +1,17 @@
 {
- "bijgewerkt": "8 dec 2026",
+ "bijgewerkt": "9 dec 2026",
  "quote": {
-  "tekst": "My conclusion was: let's make our own games.",
-  "wie": "Satoshi Tajiri, bedenker van Pokémon, interview met TIME (1999)"
+  "tekst": "The more one does and sees and feels, the more one is able to do.",
+  "wie": "Amelia Earhart, pilote, geciteerd in 'Soaring Wings' (1939)"
  },
  "aftellen": {
-  "titel": "Teardown Rally: gratis racemodus",
-  "datum": "2026-12-08"
+  "titel": "s&box wordt gratis",
+  "datum": "2026-12-10"
  },
  "secties": [
   {
    "id": "tcg",
    "items": [
-    {
-     "datum": "2026-12-04",
-     "tot": "2026-12-08",
-     "titel": "30th Celebration Binder Collection",
-     "sub": "verzamelmap met 5 boosters"
-    },
-    {
-     "datum": "2026-12-04",
-     "tot": "2026-12-08",
-     "titel": "30th Celebration tins",
-     "sub": "met Sylveon ex of Greninja ex"
-    },
     {
      "datum": "2026-12-11",
      "tot": "2026-12-15",
@@ -80,12 +68,12 @@
    "id": "flareon",
    "items": [
     {
-     "titel": "Weetje: Flareon wint van twee broertjes",
-     "sub": "als enige Eeveelution sterk tegen twee andere: Leafeon en Glaceon"
+     "titel": "Weetje: shiny Flareon is minder rood",
+     "sub": "de zeldzame shiny-versie heeft een vooral oranje vacht"
     },
     {
-     "titel": "Tip: maak je kaarten nooit nat schoon",
-     "sub": "veeg stof weg met een zacht, droog doekje; water laat kaarten bobbelen"
+     "titel": "Tip: maak een top-3 verlanglijst",
+     "sub": "kies vooraf je 3 liefste Flareons, dan ruil je gerichter"
     }
    ]
   },
@@ -118,14 +106,14 @@
   }
  ],
  "kaart": {
-  "naam": "Sylveon V",
-  "pokemon": "sylveon",
-  "set": "Evolving Skies",
-  "nummer": "184/203",
-  "jaar": "2021",
-  "zeldzaamheid": "Ultra Rare (alternate full art)",
-  "over": "Een 'alternate art' uit Evolving Skies, de set vol Eeveelutions die bij verzamelaars enorm geliefd is. Getekend door Yuu Nishida.",
-  "afbeelding": "https://images.pokemontcg.io/swsh7/184.png"
+  "naam": "Jolteon",
+  "pokemon": "jolteon",
+  "set": "Skyridge",
+  "nummer": "H12/H32",
+  "jaar": "2003",
+  "zeldzaamheid": "Rare Holo",
+  "over": "Uit Skyridge, de allerlaatste set van Wizards of the Coast. De holo's in deze set hebben een eigen nummering met een H ervoor.",
+  "afbeelding": "https://images.pokemontcg.io/ecard3/H12.png"
  },
  "gehad": {
   "quotes": [
@@ -165,7 +153,8 @@
    "If I have seen further it is by standing on the shoulders of Giants.",
    "One child, one teacher, one book, and one pen can change the world.",
    "It is our choices, Harry, that show what we truly are, far more than our abilities.",
-   "My conclusion was: let's make our own games."
+   "My conclusion was: let's make our own games.",
+   "The more one does and sees and feels, the more one is able to do."
   ],
   "weetjes": [
    "Topstuk om naar te zoeken: Flareon ex — Special Illustration Rare uit Prismatic Evolutions (146/131)",
@@ -236,7 +225,9 @@
    "Weetje: Flareon met Superpower in Pokémon GO — wie Eevee evolueerde op Community Day (aug 2021), kreeg Flareon met Superpower",
    "Tip: zet je verzamelmap rechtop in de kast — plat met spullen erbovenop drukt je kaarten krom",
    "Weetje: Flareon wint van twee broertjes — als enige Eeveelution sterk tegen twee andere: Leafeon en Glaceon",
-   "Tip: maak je kaarten nooit nat schoon — veeg stof weg met een zacht, droog doekje; water laat kaarten bobbelen"
+   "Tip: maak je kaarten nooit nat schoon — veeg stof weg met een zacht, droog doekje; water laat kaarten bobbelen",
+   "Weetje: shiny Flareon is minder rood — de zeldzame shiny-versie heeft een vooral oranje vacht",
+   "Tip: maak een top-3 verlanglijst — kies vooraf je 3 liefste Flareons, dan ruil je gerichter"
   ],
   "kaarten": [
    "Flareon ex – Prismatic Evolutions 146/131",
@@ -274,7 +265,8 @@
    "Leafeon ex – Prismatic Evolutions 144/131",
    "Umbreon ex – Prismatic Evolutions 161/131",
    "Flareon-EX – Generations RC28/RC32",
-   "Sylveon V – Evolving Skies 184/203"
+   "Sylveon V – Evolving Skies 184/203",
+   "Jolteon – Skyridge H12/H32"
   ]
  }
 }

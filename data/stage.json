@@ -1,12 +1,12 @@
 {
- "bijgewerkt": "8 dec 2026",
+ "bijgewerkt": "9 dec 2026",
  "quote": {
-  "tekst": "There isn't one right or official path for idols—there's a lot you can only learn as you go.",
-  "wie": "Jungwon (ENHYPEN), interview met Weverse Magazine"
+  "tekst": "The fact that we are running towards something all together, that itself is like a goal that should be a standard.",
+  "wie": "Bang Chan (Stray Kids), interview met Rolling Stone (2025)"
  },
  "aftellen": {
-  "titel": "Sunghoon (ENHYPEN) jarig",
-  "datum": "2026-12-08"
+  "titel": "Ni-ki (ENHYPEN) jarig",
+  "datum": "2026-12-09"
  },
  "secties": [
   {
@@ -97,11 +97,6 @@
    "id": "jarig",
    "items": [
     {
-     "datum": "2026-12-08",
-     "titel": "Sunghoon",
-     "sub": "ENHYPEN"
-    },
-    {
      "datum": "2026-12-09",
      "titel": "Ni-ki",
      "sub": "ENHYPEN"
@@ -120,11 +115,11 @@
   }
  ],
  "nummer": {
-  "titel": "Blessed-Cursed",
-  "artiest": "ENHYPEN",
-  "album": "DIMENSION : ANSWER",
-  "jaar": "2022",
-  "over": "Over je losmaken van de regels en verwachtingen van anderen en je eigen weg kiezen. Volgens Jay het nummer dat ENHYPEN het best laat zien."
+  "titel": "Cupid",
+  "artiest": "FIFTY FIFTY",
+  "album": "The Beginning: Cupid",
+  "jaar": "2023",
+  "over": "Over een meisje dat verliefd is zonder dat het iets terug krijgt. Deze girlgroup uit 2022 kwam er als eerste K-pop-girlgroup mee in de Britse top 10."
  },
  "gehad": {
   "quotes": [
@@ -178,7 +173,8 @@
    "Everyone reaches their goals at a different pace, so I just hope they keep working hard and stay in it for the long run.",
    "We are on our way to looking for our own answers in being artists and as individuals.",
    "The amount of joy I derive from doing this is way higher than the amount of difficulty.",
-   "There isn't one right or official path for idols—there's a lot you can only learn as you go."
+   "There isn't one right or official path for idols—there's a lot you can only learn as you go.",
+   "The fact that we are running towards something all together, that itself is like a goal that should be a standard."
   ],
   "nummers": [
    "Masterpiece – LNGSHOT",
@@ -227,7 +223,8 @@
    "What You Want – CORTIS",
    "Chk Chk Boom – Stray Kids",
    "WA DA DA – Kep1er",
-   "Blessed-Cursed – ENHYPEN"
+   "Blessed-Cursed – ENHYPEN",
+   "Cupid – FIFTY FIFTY"
   ]
  }
 }
