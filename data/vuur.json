@@ -1,12 +1,12 @@
 {
- "bijgewerkt": "9 dec 2026",
+ "bijgewerkt": "10 dec 2026",
  "quote": {
   "tekst": "The more one does and sees and feels, the more one is able to do.",
   "wie": "Amelia Earhart, pilote, geciteerd in 'Soaring Wings' (1939)"
  },
  "aftellen": {
   "titel": "s&box wordt gratis",
-  "datum": "2026-12-10"
+  "datum": "2026-12-15"
  },
  "secties": [
   {
@@ -21,7 +21,8 @@
     {
      "datum": "2027-01-23",
      "titel": "Prerelease Flowing Fists",
-     "sub": "Build & Battle-toernooien in de winkels"
+     "sub": "Build & Battle-toernooien in de winkels",
+     "tot": "2027-01-31"
     },
     {
      "datum": "2027-01-29",
@@ -61,6 +62,12 @@
      "tot": "2027-01-03",
      "titel": "Flanders Card Expo",
      "sub": "Hulshout (België) · Sportbar Hulshout"
+    },
+    {
+     "datum": "2027-01-23",
+     "tot": "2027-01-24",
+     "titel": "Verzamelbeurs Etten-Leur",
+     "sub": "Etten-Leur · Wijkgebouw De Gong · ruilbeurs"
     }
    ]
   },
@@ -87,10 +94,10 @@
      "sub": "gratis update vanaf 8 dec, 14:00 · races, cups en sabotage"
     },
     {
-     "datum": "2026-12-10",
-     "tot": "2026-12-14",
+     "datum": "2026-12-15",
+     "tot": "2026-12-19",
      "titel": "s&box wordt gratis",
-     "sub": "Facepunch: vanaf 10 dec free-to-play op Steam"
+     "sub": "Facepunch: 5 dagen uitgesteld, vanaf 15 dec gratis op Steam"
     },
     {
      "datum": "2026-12-17",

@@ -1,30 +1,32 @@
 {
- "bijgewerkt": "9 dec 2026",
+ "bijgewerkt": "10 dec 2026",
  "quote": {
-  "tekst": "The fact that we are running towards something all together, that itself is like a goal that should be a standard.",
-  "wie": "Bang Chan (Stray Kids), interview met Rolling Stone (2025)"
+  "tekst": "The fact that you always get a new tomorrow seemed like another miracle to us.",
+  "wie": "Taehyun (TXT), interview met NME over 'minisode 3: TOMORROW' (2024)"
  },
  "aftellen": {
-  "titel": "Ni-ki (ENHYPEN) jarig",
-  "datum": "2026-12-09"
+  "titel": "Stray Kids: SKZ-REPLAY Pt.2",
+  "datum": "2026-12-17"
  },
  "secties": [
   {
    "id": "nieuw",
    "items": [
     {
-     "titel": "Stray Kids: extra concerten in Seoul",
-     "sub": "1 en 2 jan 2027 in Gocheok Sky Dome, onderdeel van RUN IT"
-    },
-    {
-     "titel": "Stray Kids: wereldtour 'RUN IT' 2027",
-     "sub": "stadiontour door Azië, Amerika en Europa, ook Arnhem"
+     "datum": "2026-12-17",
+     "tot": "2026-12-21",
+     "titel": "Stray Kids: SKZ-REPLAY 2026 Pt.2",
+     "sub": "nieuw digitaal album op 17 dec, met eigen nummers van de leden"
     },
     {
      "datum": "2026-12-24",
      "tot": "2026-12-25",
      "titel": "SBS Gayo Daejeon",
      "sub": "TXT, Yeonjun (ook presentator), Stray Kids en EVAN"
+    },
+    {
+     "titel": "Stray Kids: extra concerten in Seoul",
+     "sub": "1 en 2 jan 2027 in Gocheok Sky Dome, onderdeel van RUN IT"
     },
     {
      "titel": "Lee Know: soloalbum begin 2027",
@@ -71,7 +73,8 @@
    "items": [
     {
      "datum": "2026-12-11",
-     "titel": "TXT · New York",
+     "tot": "2026-12-14",
+     "titel": "TXT · New York, Boston, Washington",
      "sub": "VS, iHeartRadio Jingle Ball"
     },
     {
@@ -97,11 +100,6 @@
    "id": "jarig",
    "items": [
     {
-     "datum": "2026-12-09",
-     "titel": "Ni-ki",
-     "sub": "ENHYPEN"
-    },
-    {
      "datum": "2027-01-21",
      "titel": "Ohyul",
      "sub": "LNGSHOT"
@@ -110,16 +108,21 @@
      "datum": "2027-02-05",
      "titel": "Taehyun",
      "sub": "TXT"
+    },
+    {
+     "datum": "2027-02-08",
+     "titel": "I.N",
+     "sub": "Stray Kids"
     }
    ]
   }
  ],
  "nummer": {
-  "titel": "Cupid",
-  "artiest": "FIFTY FIFTY",
-  "album": "The Beginning: Cupid",
-  "jaar": "2023",
-  "over": "Over een meisje dat verliefd is zonder dat het iets terug krijgt. Deze girlgroup uit 2022 kwam er als eerste K-pop-girlgroup mee in de Britse top 10."
+  "titel": "Deja Vu",
+  "artiest": "TXT (TOMORROW X TOGETHER)",
+  "album": "minisode 3: TOMORROW",
+  "jaar": "2024",
+  "over": "Over 'anemoia': heimwee naar een tijd die je zelf nooit meemaakte, en uitkijken naar een weerzien. Het mini-album verkocht op de eerste dag ruim een miljoen keer."
  },
  "gehad": {
   "quotes": [
@@ -174,7 +177,8 @@
    "We are on our way to looking for our own answers in being artists and as individuals.",
    "The amount of joy I derive from doing this is way higher than the amount of difficulty.",
    "There isn't one right or official path for idols—there's a lot you can only learn as you go.",
-   "The fact that we are running towards something all together, that itself is like a goal that should be a standard."
+   "The fact that we are running towards something all together, that itself is like a goal that should be a standard.",
+   "The fact that you always get a new tomorrow seemed like another miracle to us."
   ],
   "nummers": [
    "Masterpiece – LNGSHOT",
@@ -224,7 +228,8 @@
    "Chk Chk Boom – Stray Kids",
    "WA DA DA – Kep1er",
    "Blessed-Cursed – ENHYPEN",
-   "Cupid – FIFTY FIFTY"
+   "Cupid – FIFTY FIFTY",
+   "Deja Vu – TXT (TOMORROW X TOGETHER)"
   ]
  }
 }
