@@ -1,8 +1,8 @@
 {
- "bijgewerkt": "10 dec 2026",
+ "bijgewerkt": "12 dec 2026",
  "quote": {
-  "tekst": "The more one does and sees and feels, the more one is able to do.",
-  "wie": "Amelia Earhart, pilote, geciteerd in 'Soaring Wings' (1939)"
+  "tekst": "The brick walls are there to give us a chance to show how badly we want something.",
+  "wie": "Randy Pausch, informaticus en maker van leerprogramma Alice, 'The Last Lecture' (2007)"
  },
  "aftellen": {
   "titel": "s&box wordt gratis",
@@ -75,12 +75,12 @@
    "id": "flareon",
    "items": [
     {
-     "titel": "Weetje: shiny Flareon is minder rood",
-     "sub": "de zeldzame shiny-versie heeft een vooral oranje vacht"
+     "titel": "Weetje: Flareon is taai tegen vijf types",
+     "sub": "gras, ijs, insect, staal en fee doen hem maar half zoveel schade"
     },
     {
-     "titel": "Tip: maak een top-3 verlanglijst",
-     "sub": "kies vooraf je 3 liefste Flareons, dan ruil je gerichter"
+     "titel": "Tip: vraag eerst voor je pakt",
+     "sub": "op een beurs is het netjes om te vragen of je een kaart mag vasthouden"
     }
    ]
   },
@@ -113,14 +113,14 @@
   }
  ],
  "kaart": {
-  "naam": "Jolteon",
-  "pokemon": "jolteon",
-  "set": "Skyridge",
-  "nummer": "H12/H32",
-  "jaar": "2003",
-  "zeldzaamheid": "Rare Holo",
-  "over": "Uit Skyridge, de allerlaatste set van Wizards of the Coast. De holo's in deze set hebben een eigen nummering met een H ervoor.",
-  "afbeelding": "https://images.pokemontcg.io/ecard3/H12.png"
+  "naam": "Flareon",
+  "pokemon": "flareon",
+  "set": "Undaunted",
+  "nummer": "26/90",
+  "jaar": "2010",
+  "zeldzaamheid": "Uncommon",
+  "over": "Uit de HeartGold & SoulSilver-tijd. Op de tekening van kawayoo ligt een Vuursteen bij Flareon, en in Call of Legends kwam hij terug met een nieuwe illustratie.",
+  "afbeelding": "https://images.pokemontcg.io/hgss3/26.png"
  },
  "gehad": {
   "quotes": [
@@ -161,7 +161,8 @@
    "One child, one teacher, one book, and one pen can change the world.",
    "It is our choices, Harry, that show what we truly are, far more than our abilities.",
    "My conclusion was: let's make our own games.",
-   "The more one does and sees and feels, the more one is able to do."
+   "The more one does and sees and feels, the more one is able to do.",
+   "The brick walls are there to give us a chance to show how badly we want something."
   ],
   "weetjes": [
    "Topstuk om naar te zoeken: Flareon ex — Special Illustration Rare uit Prismatic Evolutions (146/131)",
@@ -234,7 +235,9 @@
    "Weetje: Flareon wint van twee broertjes — als enige Eeveelution sterk tegen twee andere: Leafeon en Glaceon",
    "Tip: maak je kaarten nooit nat schoon — veeg stof weg met een zacht, droog doekje; water laat kaarten bobbelen",
    "Weetje: shiny Flareon is minder rood — de zeldzame shiny-versie heeft een vooral oranje vacht",
-   "Tip: maak een top-3 verlanglijst — kies vooraf je 3 liefste Flareons, dan ruil je gerichter"
+   "Tip: maak een top-3 verlanglijst — kies vooraf je 3 liefste Flareons, dan ruil je gerichter",
+   "Weetje: Flareon is taai tegen vijf types — gras, ijs, insect, staal en fee doen hem maar half zoveel schade",
+   "Tip: vraag eerst voor je pakt — op een beurs is het netjes om te vragen of je een kaart mag vasthouden"
   ],
   "kaarten": [
    "Flareon ex – Prismatic Evolutions 146/131",
@@ -273,7 +276,8 @@
    "Umbreon ex – Prismatic Evolutions 161/131",
    "Flareon-EX – Generations RC28/RC32",
    "Sylveon V – Evolving Skies 184/203",
-   "Jolteon – Skyridge H12/H32"
+   "Jolteon – Skyridge H12/H32",
+   "Flareon – Undaunted 26/90"
   ]
  }
 }

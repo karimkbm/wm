@@ -1,8 +1,8 @@
 {
- "bijgewerkt": "11 dec 2026",
+ "bijgewerkt": "12 dec 2026",
  "quote": {
-  "tekst": "It's almost like five percent talent and 95 percent effort.",
-  "wie": "Seungmin (Stray Kids), interview met Harper's Bazaar Singapore (2025)"
+  "tekst": "Our goal isn't just to be the first — it's to keep growing and reaching even greater heights.",
+  "wie": "Jake (ENHYPEN), coverinterview met Billboard Korea (2025)"
  },
  "aftellen": {
   "titel": "Stray Kids: SKZ-REPLAY Pt.2",
@@ -118,11 +118,11 @@
   }
  ],
  "nummer": {
-  "titel": "ANTIFRAGILE",
-  "artiest": "LE SSERAFIM",
-  "album": "ANTIFRAGILE",
-  "jaar": "2022",
-  "over": "Over moeilijke tijden die je juist sterker maken: tegenslag als brandstof om te groeien. Rolling Stone zette het in de lijst van beste K-popnummers ooit."
+  "titel": "My Pace",
+  "artiest": "Stray Kids",
+  "album": "I Am Who",
+  "jaar": "2018",
+  "over": "Een vrolijk hiphopnummer over je niet vergelijken met anderen en in je eigen tempo vooruitgaan. Geschreven door 3RACHA: Bang Chan, Changbin en Han."
  },
  "gehad": {
   "quotes": [
@@ -179,7 +179,8 @@
    "There isn't one right or official path for idols—there's a lot you can only learn as you go.",
    "The fact that we are running towards something all together, that itself is like a goal that should be a standard.",
    "The fact that you always get a new tomorrow seemed like another miracle to us.",
-   "It's almost like five percent talent and 95 percent effort."
+   "It's almost like five percent talent and 95 percent effort.",
+   "Our goal isn't just to be the first — it's to keep growing and reaching even greater heights."
   ],
   "nummers": [
    "Masterpiece – LNGSHOT",
@@ -231,7 +232,8 @@
    "Blessed-Cursed – ENHYPEN",
    "Cupid – FIFTY FIFTY",
    "Deja Vu – TXT (TOMORROW X TOGETHER)",
-   "ANTIFRAGILE – LE SSERAFIM"
+   "ANTIFRAGILE – LE SSERAFIM",
+   "My Pace – Stray Kids"
   ]
  }
 }
