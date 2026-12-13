@@ -1,8 +1,8 @@
 {
- "bijgewerkt": "12 dec 2026",
+ "bijgewerkt": "13 dec 2026",
  "quote": {
-  "tekst": "The brick walls are there to give us a chance to show how badly we want something.",
-  "wie": "Randy Pausch, informaticus en maker van leerprogramma Alice, 'The Last Lecture' (2007)"
+  "tekst": "Victory awaits him who has everything in order — luck, people call it.",
+  "wie": "Roald Amundsen, poolreiziger, in zijn boek 'The South Pole' (1912)"
  },
  "aftellen": {
   "titel": "s&box wordt gratis",
@@ -75,24 +75,18 @@
    "id": "flareon",
    "items": [
     {
-     "titel": "Weetje: Flareon is taai tegen vijf types",
-     "sub": "gras, ijs, insect, staal en fee doen hem maar half zoveel schade"
+     "titel": "Weetje: Flareon zat al in Pokémon Pinball",
+     "sub": "in de flipperkast-game voor de Game Boy Color kon Eevee al Flareon worden"
     },
     {
-     "titel": "Tip: vraag eerst voor je pakt",
-     "sub": "op een beurs is het netjes om te vragen of je een kaart mag vasthouden"
+     "titel": "Tip: open boosters aan een schone tafel",
+     "sub": "droog en zonder kruimels: zo krijgen nieuwe kaarten geen vlekjes of kreukjes"
     }
    ]
   },
   {
    "id": "gaming",
    "items": [
-    {
-     "datum": "2026-12-08",
-     "tot": "2026-12-12",
-     "titel": "Teardown Rally: gratis racemodus",
-     "sub": "gratis update vanaf 8 dec, 14:00 · races, cups en sabotage"
-    },
     {
      "datum": "2026-12-15",
      "tot": "2026-12-19",
@@ -113,14 +107,14 @@
   }
  ],
  "kaart": {
-  "naam": "Flareon",
-  "pokemon": "flareon",
-  "set": "Undaunted",
-  "nummer": "26/90",
-  "jaar": "2010",
-  "zeldzaamheid": "Uncommon",
-  "over": "Uit de HeartGold & SoulSilver-tijd. Op de tekening van kawayoo ligt een Vuursteen bij Flareon, en in Call of Legends kwam hij terug met een nieuwe illustratie.",
-  "afbeelding": "https://images.pokemontcg.io/hgss3/26.png"
+  "naam": "Umbreon V",
+  "pokemon": "umbreon",
+  "set": "Evolving Skies",
+  "nummer": "189/203",
+  "jaar": "2021",
+  "zeldzaamheid": "Ultra Rare (Alternate Art)",
+  "over": "Een 'alternate art'-kaart: de hele kaart is één grote tekening in plaats van een plaatje in een kader. Evolving Skies zit vol Eeveelutions en is daarom geliefd bij verzamelaars.",
+  "afbeelding": "https://images.pokemontcg.io/swsh7/189.png"
  },
  "gehad": {
   "quotes": [
@@ -162,7 +156,8 @@
    "It is our choices, Harry, that show what we truly are, far more than our abilities.",
    "My conclusion was: let's make our own games.",
    "The more one does and sees and feels, the more one is able to do.",
-   "The brick walls are there to give us a chance to show how badly we want something."
+   "The brick walls are there to give us a chance to show how badly we want something.",
+   "Victory awaits him who has everything in order — luck, people call it."
   ],
   "weetjes": [
    "Topstuk om naar te zoeken: Flareon ex — Special Illustration Rare uit Prismatic Evolutions (146/131)",
@@ -237,7 +232,9 @@
    "Weetje: shiny Flareon is minder rood — de zeldzame shiny-versie heeft een vooral oranje vacht",
    "Tip: maak een top-3 verlanglijst — kies vooraf je 3 liefste Flareons, dan ruil je gerichter",
    "Weetje: Flareon is taai tegen vijf types — gras, ijs, insect, staal en fee doen hem maar half zoveel schade",
-   "Tip: vraag eerst voor je pakt — op een beurs is het netjes om te vragen of je een kaart mag vasthouden"
+   "Tip: vraag eerst voor je pakt — op een beurs is het netjes om te vragen of je een kaart mag vasthouden",
+   "Weetje: Flareon zat al in Pokémon Pinball — in de flipperkast-game voor de Game Boy Color kon Eevee al Flareon worden",
+   "Tip: open boosters aan een schone tafel — droog en zonder kruimels: zo krijgen nieuwe kaarten geen vlekjes of kreukjes"
   ],
   "kaarten": [
    "Flareon ex – Prismatic Evolutions 146/131",
@@ -277,7 +274,8 @@
    "Flareon-EX – Generations RC28/RC32",
    "Sylveon V – Evolving Skies 184/203",
    "Jolteon – Skyridge H12/H32",
-   "Flareon – Undaunted 26/90"
+   "Flareon – Undaunted 26/90",
+   "Umbreon V – Evolving Skies 189/203"
   ]
  }
 }

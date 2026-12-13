@@ -1,8 +1,8 @@
 {
- "bijgewerkt": "12 dec 2026",
+ "bijgewerkt": "13 dec 2026",
  "quote": {
-  "tekst": "Our goal isn't just to be the first — it's to keep growing and reaching even greater heights.",
-  "wie": "Jake (ENHYPEN), coverinterview met Billboard Korea (2025)"
+  "tekst": "I'd define myself as someone who always gives my all.",
+  "wie": "Yeonjun (TXT), interview met Esquire India over 'No Labels: Part 02' (2026)"
  },
  "aftellen": {
   "titel": "Stray Kids: SKZ-REPLAY Pt.2",
@@ -78,11 +78,6 @@
      "sub": "VS, iHeartRadio Jingle Ball"
     },
     {
-     "datum": "2026-12-12",
-     "titel": "Stray Kids · Taipei",
-     "sub": "Taiwan, Taipei Dome"
-    },
-    {
      "datum": "2026-12-19",
      "tot": "2026-12-20",
      "titel": "TXT · Fukuoka",
@@ -118,11 +113,11 @@
   }
  ],
  "nummer": {
-  "titel": "My Pace",
-  "artiest": "Stray Kids",
-  "album": "I Am Who",
-  "jaar": "2018",
-  "over": "Een vrolijk hiphopnummer over je niet vergelijken met anderen en in je eigen tempo vooruitgaan. Geschreven door 3RACHA: Bang Chan, Changbin en Han."
+  "titel": "Love Lee",
+  "artiest": "AKMU",
+  "album": "Love Episode",
+  "jaar": "2023",
+  "over": "AKMU is een broer-en-zusduo. Chan-hyuk schreef dit vrolijke liefdesliedje als cadeautje voor fans; de titel speelt met 'lovely' en hun achternaam Lee."
  },
  "gehad": {
   "quotes": [
@@ -180,7 +175,8 @@
    "The fact that we are running towards something all together, that itself is like a goal that should be a standard.",
    "The fact that you always get a new tomorrow seemed like another miracle to us.",
    "It's almost like five percent talent and 95 percent effort.",
-   "Our goal isn't just to be the first — it's to keep growing and reaching even greater heights."
+   "Our goal isn't just to be the first — it's to keep growing and reaching even greater heights.",
+   "I'd define myself as someone who always gives my all."
   ],
   "nummers": [
    "Masterpiece – LNGSHOT",
@@ -233,7 +229,8 @@
    "Cupid – FIFTY FIFTY",
    "Deja Vu – TXT (TOMORROW X TOGETHER)",
    "ANTIFRAGILE – LE SSERAFIM",
-   "My Pace – Stray Kids"
+   "My Pace – Stray Kids",
+   "Love Lee – AKMU"
   ]
  }
 }
