@@ -1,8 +1,8 @@
 {
- "bijgewerkt": "13 dec 2026",
+ "bijgewerkt": "14 dec 2026",
  "quote": {
-  "tekst": "I'd define myself as someone who always gives my all.",
-  "wie": "Yeonjun (TXT), interview met Esquire India over 'No Labels: Part 02' (2026)"
+  "tekst": "Balancing the two different sides of you is really important, but it's also really hard.",
+  "wie": "Jake (ENHYPEN), interview met Rolling Stone Australia (2022)"
  },
  "aftellen": {
   "titel": "Stray Kids: SKZ-REPLAY Pt.2",
@@ -88,6 +88,12 @@
      "tot": "2026-12-27",
      "titel": "ENHYPEN · Nagoya",
      "sub": "Japan, Vantelin Dome Nagoya"
+    },
+    {
+     "datum": "2027-01-01",
+     "tot": "2027-01-02",
+     "titel": "Stray Kids · Seoul",
+     "sub": "Zuid-Korea, Gocheok Sky Dome, RUN IT"
     }
    ]
   },
@@ -108,16 +114,21 @@
      "datum": "2027-02-08",
      "titel": "I.N",
      "sub": "Stray Kids"
+    },
+    {
+     "datum": "2027-02-09",
+     "titel": "Jungwon",
+     "sub": "ENHYPEN"
     }
    ]
   }
  ],
  "nummer": {
-  "titel": "Love Lee",
-  "artiest": "AKMU",
-  "album": "Love Episode",
-  "jaar": "2023",
-  "over": "AKMU is een broer-en-zusduo. Chan-hyuk schreef dit vrolijke liefdesliedje als cadeautje voor fans; de titel speelt met 'lovely' en hun achternaam Lee."
+  "titel": "LO$ER=LO♡ER",
+  "artiest": "TXT (TOMORROW X TOGETHER)",
+  "album": "The Chaos Chapter: FIGHT OR ESCAPE",
+  "jaar": "2021",
+  "over": "Stevig poppunk-nummer over je een buitenstaander voelen, maar samen met iemand die je echt begrijpt toch sterk staan. Het vervolg op het verhaal van 'The Chaos Chapter: FREEZE'."
  },
  "gehad": {
   "quotes": [
@@ -176,7 +187,8 @@
    "The fact that you always get a new tomorrow seemed like another miracle to us.",
    "It's almost like five percent talent and 95 percent effort.",
    "Our goal isn't just to be the first — it's to keep growing and reaching even greater heights.",
-   "I'd define myself as someone who always gives my all."
+   "I'd define myself as someone who always gives my all.",
+   "Balancing the two different sides of you is really important, but it's also really hard."
   ],
   "nummers": [
    "Masterpiece – LNGSHOT",
@@ -230,7 +242,8 @@
    "Deja Vu – TXT (TOMORROW X TOGETHER)",
    "ANTIFRAGILE – LE SSERAFIM",
    "My Pace – Stray Kids",
-   "Love Lee – AKMU"
+   "Love Lee – AKMU",
+   "LO$ER=LO♡ER – TXT (TOMORROW X TOGETHER)"
   ]
  }
 }
