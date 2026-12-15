@@ -1,8 +1,8 @@
 {
- "bijgewerkt": "14 dec 2026",
+ "bijgewerkt": "15 dec 2026",
  "quote": {
-  "tekst": "Balancing the two different sides of you is really important, but it's also really hard.",
-  "wie": "Jake (ENHYPEN), interview met Rolling Stone Australia (2022)"
+  "tekst": "Don't worry too much. You're a lot stronger than you think, and you are going to do incredible things.",
+  "wie": "Soobin (TXT), advies aan zijn jongere zelf, interview met ELLE India (2026)"
  },
  "aftellen": {
   "titel": "Stray Kids: SKZ-REPLAY Pt.2",
@@ -72,12 +72,6 @@
    "id": "tour",
    "items": [
     {
-     "datum": "2026-12-11",
-     "tot": "2026-12-14",
-     "titel": "TXT · New York, Boston, Washington",
-     "sub": "VS, iHeartRadio Jingle Ball"
-    },
-    {
      "datum": "2026-12-19",
      "tot": "2026-12-20",
      "titel": "TXT · Fukuoka",
@@ -124,11 +118,11 @@
   }
  ],
  "nummer": {
-  "titel": "LO$ER=LO♡ER",
-  "artiest": "TXT (TOMORROW X TOGETHER)",
-  "album": "The Chaos Chapter: FIGHT OR ESCAPE",
-  "jaar": "2021",
-  "over": "Stevig poppunk-nummer over je een buitenstaander voelen, maar samen met iemand die je echt begrijpt toch sterk staan. Het vervolg op het verhaal van 'The Chaos Chapter: FREEZE'."
+  "titel": "JIKJIN",
+  "artiest": "TREASURE",
+  "album": "THE SECOND STEP : CHAPTER ONE",
+  "jaar": "2022",
+  "over": "Boygroup van YG Entertainment. 'Jikjin' betekent 'rechtdoor gaan': een krachtig hiphopnummer over vastberaden vooruit blijven gaan en nieuwe uitdagingen aangaan."
  },
  "gehad": {
   "quotes": [
@@ -188,7 +182,8 @@
    "It's almost like five percent talent and 95 percent effort.",
    "Our goal isn't just to be the first — it's to keep growing and reaching even greater heights.",
    "I'd define myself as someone who always gives my all.",
-   "Balancing the two different sides of you is really important, but it's also really hard."
+   "Balancing the two different sides of you is really important, but it's also really hard.",
+   "Don't worry too much. You're a lot stronger than you think, and you are going to do incredible things."
   ],
   "nummers": [
    "Masterpiece – LNGSHOT",
@@ -243,7 +238,8 @@
    "ANTIFRAGILE – LE SSERAFIM",
    "My Pace – Stray Kids",
    "Love Lee – AKMU",
-   "LO$ER=LO♡ER – TXT (TOMORROW X TOGETHER)"
+   "LO$ER=LO♡ER – TXT (TOMORROW X TOGETHER)",
+   "JIKJIN – TREASURE"
   ]
  }
 }
