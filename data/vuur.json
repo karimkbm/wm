@@ -1,23 +1,17 @@
 {
- "bijgewerkt": "15 dec 2026",
+ "bijgewerkt": "16 dec 2026",
  "quote": {
-  "tekst": "Your time is limited, so don't waste it living someone else's life.",
-  "wie": "Steve Jobs, oprichter van Apple, speech op Stanford University (2005)"
+  "tekst": "Only the disciplined ones in life are free. If you are undisciplined, you are a slave to your moods and your passions.",
+  "wie": "Eliud Kipchoge, olympisch kampioen marathon, interview met Daily Nation (2018)"
  },
  "aftellen": {
-  "titel": "s&box wordt gratis",
-  "datum": "2026-12-15"
+  "titel": "Steam Winter Sale",
+  "datum": "2026-12-17"
  },
  "secties": [
   {
    "id": "tcg",
    "items": [
-    {
-     "datum": "2026-12-11",
-     "tot": "2026-12-15",
-     "titel": "Mega Greninja ex League Battle Deck",
-     "sub": "kant-en-klaar deck om mee te spelen"
-    },
     {
      "datum": "2027-01-23",
      "titel": "Prerelease Flowing Fists",
@@ -78,12 +72,12 @@
    "id": "flareon",
    "items": [
     {
-     "titel": "Weetje: Flareon in New Pokémon Snap",
-     "sub": "op de vulkaan Fireflow Volcano (level 3) kun je hem op de foto zetten"
+     "titel": "Weetje: Flareon ex in Pokémon TCG Pocket",
+     "sub": "in de set Eevee Grove (juni 2025), met een eigen Flareon ex-themadeck"
     },
     {
-     "titel": "Tip: bewaar je map niet bij de verwarming",
-     "sub": "warmte en droge lucht laten kaarten krom trekken: kies een koele kast"
+     "titel": "Tip: plak geen stickers op je kaarten",
+     "sub": "lijm laat plakresten en vlekken achter; schrijf notities op een briefje"
     }
    ]
   },
@@ -110,14 +104,14 @@
   }
  ],
  "kaart": {
-  "naam": "Glaceon LV.X",
-  "pokemon": "glaceon",
-  "set": "Majestic Dawn",
-  "nummer": "98/100",
-  "jaar": "2008",
-  "zeldzaamheid": "Rare Holo LV.X",
-  "over": "Een LV.X-kaart: die leg je bovenop een gewone Glaceon om hem een level hoger te maken. Majestic Dawn was de eerste Engelse set met Leafeon en Glaceon.",
-  "afbeelding": "https://images.pokemontcg.io/dp5/98.png"
+  "naam": "Flareon",
+  "pokemon": "flareon",
+  "set": "Legendary Collection",
+  "nummer": "10/110",
+  "jaar": "2002",
+  "zeldzaamheid": "Rare Holo",
+  "over": "Deze set bracht klassiekers uit de eerste sets terug, met dezelfde tekening van Kagemaru Himeno. Legendary Collection had als eerste Engelse set reverse holo's met een vuurwerkpatroon.",
+  "afbeelding": "https://images.pokemontcg.io/base6/10.png"
  },
  "gehad": {
   "quotes": [
@@ -161,7 +155,8 @@
    "The more one does and sees and feels, the more one is able to do.",
    "The brick walls are there to give us a chance to show how badly we want something.",
    "Victory awaits him who has everything in order — luck, people call it.",
-   "Your time is limited, so don't waste it living someone else's life."
+   "Your time is limited, so don't waste it living someone else's life.",
+   "Only the disciplined ones in life are free. If you are undisciplined, you are a slave to your moods and your passions."
   ],
   "weetjes": [
    "Topstuk om naar te zoeken: Flareon ex — Special Illustration Rare uit Prismatic Evolutions (146/131)",
@@ -240,7 +235,9 @@
    "Weetje: Flareon zat al in Pokémon Pinball — in de flipperkast-game voor de Game Boy Color kon Eevee al Flareon worden",
    "Tip: open boosters aan een schone tafel — droog en zonder kruimels: zo krijgen nieuwe kaarten geen vlekjes of kreukjes",
    "Weetje: Flareon in New Pokémon Snap — op de vulkaan Fireflow Volcano (level 3) kun je hem op de foto zetten",
-   "Tip: bewaar je map niet bij de verwarming — warmte en droge lucht laten kaarten krom trekken: kies een koele kast"
+   "Tip: bewaar je map niet bij de verwarming — warmte en droge lucht laten kaarten krom trekken: kies een koele kast",
+   "Weetje: Flareon ex in Pokémon TCG Pocket — in de set Eevee Grove (juni 2025), met een eigen Flareon ex-themadeck",
+   "Tip: plak geen stickers op je kaarten — lijm laat plakresten en vlekken achter; schrijf notities op een briefje"
   ],
   "kaarten": [
    "Flareon ex – Prismatic Evolutions 146/131",
@@ -282,7 +279,8 @@
    "Jolteon – Skyridge H12/H32",
    "Flareon – Undaunted 26/90",
    "Umbreon V – Evolving Skies 189/203",
-   "Glaceon LV.X – Majestic Dawn 98/100"
+   "Glaceon LV.X – Majestic Dawn 98/100",
+   "Flareon – Legendary Collection 10/110"
   ]
  }
 }
