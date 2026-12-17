@@ -1,12 +1,12 @@
 {
- "bijgewerkt": "16 dec 2026",
+ "bijgewerkt": "17 dec 2026",
  "quote": {
-  "tekst": "Only the disciplined ones in life are free. If you are undisciplined, you are a slave to your moods and your passions.",
-  "wie": "Eliud Kipchoge, olympisch kampioen marathon, interview met Daily Nation (2018)"
+  "tekst": "A good idea is something that does not solve just one single problem, but rather can solve multiple problems at once.",
+  "wie": "Shigeru Miyamoto, maker van Mario en Zelda, interview van Nintendo (2010)"
  },
  "aftellen": {
-  "titel": "Steam Winter Sale",
-  "datum": "2026-12-17"
+  "titel": "Pokémon Beurs Etten-Leur",
+  "datum": "2026-12-19"
  },
  "secties": [
   {
@@ -36,11 +36,6 @@
    "id": "beurs",
    "items": [
     {
-     "datum": "2026-12-16",
-     "titel": "Trade Night Dongen",
-     "sub": "Dongen · De Cammeleur · ruilavond vanaf 19:00"
-    },
-    {
      "datum": "2026-12-19",
      "titel": "Pokémon Beurs Etten-Leur",
      "sub": "Etten-Leur · De Grauwe Polder · 10:00–16:00"
@@ -54,6 +49,12 @@
      "datum": "2026-12-26",
      "titel": "Xclusive Collectors Kerstspecial",
      "sub": "Rosmalen · Autotron · 11:00–16:00"
+    },
+    {
+     "datum": "2027-01-02",
+     "tot": "2027-01-03",
+     "titel": "Flanders Card Expo",
+     "sub": "Hulshout (België) · Sportbar Hulshout"
     },
     {
      "datum": "2027-01-17",
@@ -72,12 +73,12 @@
    "id": "flareon",
    "items": [
     {
-     "titel": "Weetje: Flareon ex in Pokémon TCG Pocket",
-     "sub": "in de set Eevee Grove (juni 2025), met een eigen Flareon ex-themadeck"
+     "titel": "Weetje: Flareon is net zo snel als Vaporeon",
+     "sub": "allebei basis-Speed 65; Jolteon is met 130 twee keer zo snel"
     },
     {
-     "titel": "Tip: plak geen stickers op je kaarten",
-     "sub": "lijm laat plakresten en vlekken achter; schrijf notities op een briefje"
+     "titel": "Tip: neem een harde map mee naar de beurs",
+     "sub": "zo blijven je geruilde kaarten heel in je rugzak op weg naar huis"
     }
    ]
   },
@@ -104,14 +105,14 @@
   }
  ],
  "kaart": {
-  "naam": "Flareon",
-  "pokemon": "flareon",
-  "set": "Legendary Collection",
-  "nummer": "10/110",
-  "jaar": "2002",
-  "zeldzaamheid": "Rare Holo",
-  "over": "Deze set bracht klassiekers uit de eerste sets terug, met dezelfde tekening van Kagemaru Himeno. Legendary Collection had als eerste Engelse set reverse holo's met een vuurwerkpatroon.",
-  "afbeelding": "https://images.pokemontcg.io/base6/10.png"
+  "naam": "Sylveon ex",
+  "pokemon": "sylveon",
+  "set": "Surging Sparks",
+  "nummer": "086/191",
+  "jaar": "2024",
+  "zeldzaamheid": "Double Rare",
+  "over": "Op deze kaart glinstert Sylveon in Stellar Tera-vorm; zolang hij op de bank zit, kan hij geen schade krijgen. Zijn aanval Angelite is vernoemd naar een blauwgrijze edelsteen.",
+  "afbeelding": "https://images.pokemontcg.io/sv8/86.png"
  },
  "gehad": {
   "quotes": [
@@ -156,10 +157,10 @@
    "The brick walls are there to give us a chance to show how badly we want something.",
    "Victory awaits him who has everything in order — luck, people call it.",
    "Your time is limited, so don't waste it living someone else's life.",
-   "Only the disciplined ones in life are free. If you are undisciplined, you are a slave to your moods and your passions."
+   "Only the disciplined ones in life are free. If you are undisciplined, you are a slave to your moods and your passions.",
+   "A good idea is something that does not solve just one single problem, but rather can solve multiple problems at once."
   ],
   "weetjes": [
-   "Topstuk om naar te zoeken: Flareon ex — Special Illustration Rare uit Prismatic Evolutions (146/131)",
    "Ruilkans: beurs in Tilburg — neem een lijstje mee van welke Flareons je al hebt",
    "Ruilkans: beurs in Tilburg, 30 okt–1 nov — neem een lijstje mee van welke Flareons je al hebt",
    "Weetje: Flareon is nr. 136 — in de National Pokédex, sinds de allereerste games",
@@ -237,7 +238,9 @@
    "Weetje: Flareon in New Pokémon Snap — op de vulkaan Fireflow Volcano (level 3) kun je hem op de foto zetten",
    "Tip: bewaar je map niet bij de verwarming — warmte en droge lucht laten kaarten krom trekken: kies een koele kast",
    "Weetje: Flareon ex in Pokémon TCG Pocket — in de set Eevee Grove (juni 2025), met een eigen Flareon ex-themadeck",
-   "Tip: plak geen stickers op je kaarten — lijm laat plakresten en vlekken achter; schrijf notities op een briefje"
+   "Tip: plak geen stickers op je kaarten — lijm laat plakresten en vlekken achter; schrijf notities op een briefje",
+   "Weetje: Flareon is net zo snel als Vaporeon — allebei basis-Speed 65; Jolteon is met 130 twee keer zo snel",
+   "Tip: neem een harde map mee naar de beurs — zo blijven je geruilde kaarten heel in je rugzak op weg naar huis"
   ],
   "kaarten": [
    "Flareon ex – Prismatic Evolutions 146/131",
@@ -280,7 +283,8 @@
    "Flareon – Undaunted 26/90",
    "Umbreon V – Evolving Skies 189/203",
    "Glaceon LV.X – Majestic Dawn 98/100",
-   "Flareon – Legendary Collection 10/110"
+   "Flareon – Legendary Collection 10/110",
+   "Sylveon ex – Surging Sparks 086/191"
   ]
  }
 }

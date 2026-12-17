@@ -1,12 +1,12 @@
 {
- "bijgewerkt": "16 dec 2026",
+ "bijgewerkt": "17 dec 2026",
  "quote": {
-  "tekst": "It's better to be kind and to create positive energy as an idol and as a person.",
-  "wie": "Jungwon (ENHYPEN), interview met Weverse Magazine (2021)"
+  "tekst": "Your voices matter, your ideas matter, and your feelings matter.",
+  "wie": "Yeonjun (TXT), toespraak bij de Verenigde Naties voor 80 jaar UNICEF (dec 2026)"
  },
  "aftellen": {
-  "titel": "Stray Kids: SKZ-REPLAY Pt.2",
-  "datum": "2026-12-17"
+  "titel": "SBS Gayo Daejeon",
+  "datum": "2026-12-24"
  },
  "secties": [
   {
@@ -16,7 +16,7 @@
      "datum": "2026-12-17",
      "tot": "2026-12-21",
      "titel": "Stray Kids: SKZ-REPLAY 2026 Pt.2",
-     "sub": "nieuw digitaal album op 17 dec, met eigen nummers van de leden"
+     "sub": "21 nummers, met het nieuwe titelnummer 'Irreplaceable'"
     },
     {
      "datum": "2026-12-24",
@@ -25,8 +25,8 @@
      "sub": "TXT, Yeonjun (ook presentator), Stray Kids en EVAN"
     },
     {
-     "titel": "Stray Kids: extra concerten in Seoul",
-     "sub": "1 en 2 jan 2027 in Gocheok Sky Dome, onderdeel van RUN IT"
+     "titel": "ENHYPEN: eerste show in het Midden-Oosten",
+     "sub": "2 april 2027 in Etihad Arena, Abu Dhabi"
     },
     {
      "titel": "Lee Know: soloalbum begin 2027",
@@ -84,6 +84,11 @@
      "sub": "Japan, Vantelin Dome Nagoya"
     },
     {
+     "datum": "2026-12-30",
+     "titel": "ENHYPEN · Chiba",
+     "sub": "Japan, COUNTDOWN JAPAN 26/27, Makuhari Messe"
+    },
+    {
      "datum": "2027-01-01",
      "tot": "2027-01-02",
      "titel": "Stray Kids · Seoul",
@@ -118,11 +123,11 @@
   }
  ],
  "nummer": {
-  "titel": "District 9",
-  "artiest": "Stray Kids",
-  "album": "I am NOT",
-  "jaar": "2018",
-  "over": "Het debuut-titelnummer van Stray Kids: een stoer, rebels nummer waarmee ze alle 'stray kids' in de wereld oproepen om samen hun eigen plek te maken. Mede geschreven door 3RACHA."
+  "titel": "LILAC",
+  "artiest": "IU",
+  "album": "LILAC",
+  "jaar": "2021",
+  "over": "IU is een van de grootste solo-artiesten van Korea. In dit vrolijke disco-popnummer neemt ze in de lente afscheid van haar jeugd; ze schreef de tekst zelf."
  },
  "gehad": {
   "quotes": [
@@ -184,7 +189,8 @@
    "I'd define myself as someone who always gives my all.",
    "Balancing the two different sides of you is really important, but it's also really hard.",
    "Don't worry too much. You're a lot stronger than you think, and you are going to do incredible things.",
-   "It's better to be kind and to create positive energy as an idol and as a person."
+   "It's better to be kind and to create positive energy as an idol and as a person.",
+   "Your voices matter, your ideas matter, and your feelings matter."
   ],
   "nummers": [
    "Masterpiece – LNGSHOT",
@@ -241,7 +247,8 @@
    "Love Lee – AKMU",
    "LO$ER=LO♡ER – TXT (TOMORROW X TOGETHER)",
    "JIKJIN – TREASURE",
-   "District 9 – Stray Kids"
+   "District 9 – Stray Kids",
+   "LILAC – IU"
   ]
  }
 }
