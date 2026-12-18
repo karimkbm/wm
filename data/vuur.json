@@ -1,8 +1,8 @@
 {
- "bijgewerkt": "17 dec 2026",
+ "bijgewerkt": "18 dec 2026",
  "quote": {
-  "tekst": "A good idea is something that does not solve just one single problem, but rather can solve multiple problems at once.",
-  "wie": "Shigeru Miyamoto, maker van Mario en Zelda, interview van Nintendo (2010)"
+  "tekst": "I don't like giving up on things, I am stubborn, if there's a problem I want to find an elegant solution.",
+  "wie": "Garry Newman, maker van Garry's Mod (Facepunch), over s&box (2026)"
  },
  "aftellen": {
   "titel": "Pokémon Beurs Etten-Leur",
@@ -73,12 +73,12 @@
    "id": "flareon",
    "items": [
     {
-     "titel": "Weetje: Flareon is net zo snel als Vaporeon",
-     "sub": "allebei basis-Speed 65; Jolteon is met 130 twee keer zo snel"
+     "titel": "Weetje: Flareon is deels vos, deels leeuw",
+     "sub": "zijn ontwerp lijkt geïnspireerd op vossen, leeuwen en langharige katten"
     },
     {
-     "titel": "Tip: neem een harde map mee naar de beurs",
-     "sub": "zo blijven je geruilde kaarten heel in je rugzak op weg naar huis"
+     "titel": "Tip: maak een Eeveelution-pagina",
+     "sub": "een 9-vakjespagina past precies: Eevee plus alle 8 evoluties"
     }
    ]
   },
@@ -105,14 +105,14 @@
   }
  ],
  "kaart": {
-  "naam": "Sylveon ex",
-  "pokemon": "sylveon",
-  "set": "Surging Sparks",
-  "nummer": "086/191",
-  "jaar": "2024",
-  "zeldzaamheid": "Double Rare",
-  "over": "Op deze kaart glinstert Sylveon in Stellar Tera-vorm; zolang hij op de bank zit, kan hij geen schade krijgen. Zijn aanval Angelite is vernoemd naar een blauwgrijze edelsteen.",
-  "afbeelding": "https://images.pokemontcg.io/sv8/86.png"
+  "naam": "Jolteon ☆",
+  "pokemon": "jolteon",
+  "set": "EX Power Keepers",
+  "nummer": "101/108",
+  "jaar": "2007",
+  "zeldzaamheid": "Rare Holo ☆ (Pokémon Star)",
+  "over": "Een Pokémon Star-kaart: Jolteon staat erop in zijn zeldzame shiny-kleuren. Je mag maar één ☆-kaart in je deck hebben, daarom zijn ze zo bijzonder.",
+  "afbeelding": "https://images.pokemontcg.io/ex16/101.png"
  },
  "gehad": {
   "quotes": [
@@ -158,11 +158,10 @@
    "Victory awaits him who has everything in order — luck, people call it.",
    "Your time is limited, so don't waste it living someone else's life.",
    "Only the disciplined ones in life are free. If you are undisciplined, you are a slave to your moods and your passions.",
-   "A good idea is something that does not solve just one single problem, but rather can solve multiple problems at once."
+   "A good idea is something that does not solve just one single problem, but rather can solve multiple problems at once.",
+   "I don't like giving up on things, I am stubborn, if there's a problem I want to find an elegant solution."
   ],
   "weetjes": [
-   "Ruilkans: beurs in Tilburg — neem een lijstje mee van welke Flareons je al hebt",
-   "Ruilkans: beurs in Tilburg, 30 okt–1 nov — neem een lijstje mee van welke Flareons je al hebt",
    "Weetje: Flareon is nr. 136 — in de National Pokédex, sinds de allereerste games",
    "Flareon kan zo'n 900 °C heet worden — met zijn pluizige kraag koelt hij zichzelf af (Pokédex)",
    "Sterkste aanval van alle Eeveelutions — Flareon heeft een basis-Attack van 130, Leafeon volgt met 110",
@@ -240,7 +239,9 @@
    "Weetje: Flareon ex in Pokémon TCG Pocket — in de set Eevee Grove (juni 2025), met een eigen Flareon ex-themadeck",
    "Tip: plak geen stickers op je kaarten — lijm laat plakresten en vlekken achter; schrijf notities op een briefje",
    "Weetje: Flareon is net zo snel als Vaporeon — allebei basis-Speed 65; Jolteon is met 130 twee keer zo snel",
-   "Tip: neem een harde map mee naar de beurs — zo blijven je geruilde kaarten heel in je rugzak op weg naar huis"
+   "Tip: neem een harde map mee naar de beurs — zo blijven je geruilde kaarten heel in je rugzak op weg naar huis",
+   "Weetje: Flareon is deels vos, deels leeuw — zijn ontwerp lijkt geïnspireerd op vossen, leeuwen en langharige katten",
+   "Tip: maak een Eeveelution-pagina — een 9-vakjespagina past precies: Eevee plus alle 8 evoluties"
   ],
   "kaarten": [
    "Flareon ex – Prismatic Evolutions 146/131",
@@ -284,7 +285,8 @@
    "Umbreon V – Evolving Skies 189/203",
    "Glaceon LV.X – Majestic Dawn 98/100",
    "Flareon – Legendary Collection 10/110",
-   "Sylveon ex – Surging Sparks 086/191"
+   "Sylveon ex – Surging Sparks 086/191",
+   "Jolteon ☆ – EX Power Keepers 101/108"
   ]
  }
 }
