@@ -1,8 +1,8 @@
 {
- "bijgewerkt": "18 dec 2026",
+ "bijgewerkt": "19 dec 2026",
  "quote": {
-  "tekst": "I don't like giving up on things, I am stubborn, if there's a problem I want to find an elegant solution.",
-  "wie": "Garry Newman, maker van Garry's Mod (Facepunch), over s&box (2026)"
+  "tekst": "Everything I did as a kid is kind of rolled into one—that's what Pokémon is.",
+  "wie": "Satoshi Tajiri, bedenker van Pokémon, interview met TIME (1999)"
  },
  "aftellen": {
   "titel": "Pokémon Beurs Etten-Leur",
@@ -73,12 +73,12 @@
    "id": "flareon",
    "items": [
     {
-     "titel": "Weetje: Flareon is deels vos, deels leeuw",
-     "sub": "zijn ontwerp lijkt geïnspireerd op vossen, leeuwen en langharige katten"
+     "titel": "Weetje: wie heeft Flareon bedacht?",
+     "sub": "Game Freak-ontwerper Motofumi Fujiwara tekende hem voor de eerste games"
     },
     {
-     "titel": "Tip: maak een Eeveelution-pagina",
-     "sub": "een 9-vakjespagina past precies: Eevee plus alle 8 evoluties"
+     "titel": "Tip: sleeve een topkaart meteen",
+     "sub": "schuif hem direct na het openen in een hoesje, vóór hij over tafel glijdt"
     }
    ]
   },
@@ -105,14 +105,14 @@
   }
  ],
  "kaart": {
-  "naam": "Jolteon ☆",
-  "pokemon": "jolteon",
-  "set": "EX Power Keepers",
-  "nummer": "101/108",
-  "jaar": "2007",
-  "zeldzaamheid": "Rare Holo ☆ (Pokémon Star)",
-  "over": "Een Pokémon Star-kaart: Jolteon staat erop in zijn zeldzame shiny-kleuren. Je mag maar één ☆-kaart in je deck hebben, daarom zijn ze zo bijzonder.",
-  "afbeelding": "https://images.pokemontcg.io/ex16/101.png"
+  "naam": "Espeon VMAX",
+  "pokemon": "espeon",
+  "set": "Fusion Strike",
+  "nummer": "270/264",
+  "jaar": "2021",
+  "zeldzaamheid": "Secret Rare (Alternate Art)",
+  "over": "Een alternate art-kaart: in plaats van een gewone pose zie je Espeon groot in een hele scène getekend. Een van de geliefdste Eeveelution-kaarten uit het Sword & Shield-tijdperk.",
+  "afbeelding": "https://images.pokemontcg.io/swsh8/270.png"
  },
  "gehad": {
   "quotes": [
@@ -159,11 +159,10 @@
    "Your time is limited, so don't waste it living someone else's life.",
    "Only the disciplined ones in life are free. If you are undisciplined, you are a slave to your moods and your passions.",
    "A good idea is something that does not solve just one single problem, but rather can solve multiple problems at once.",
-   "I don't like giving up on things, I am stubborn, if there's a problem I want to find an elegant solution."
+   "I don't like giving up on things, I am stubborn, if there's a problem I want to find an elegant solution.",
+   "Everything I did as a kid is kind of rolled into one—that's what Pokémon is."
   ],
   "weetjes": [
-   "Weetje: Flareon is nr. 136 — in de National Pokédex, sinds de allereerste games",
-   "Flareon kan zo'n 900 °C heet worden — met zijn pluizige kraag koelt hij zichzelf af (Pokédex)",
    "Sterkste aanval van alle Eeveelutions — Flareon heeft een basis-Attack van 130, Leafeon volgt met 110",
    "Weetje: Flareon kan zo'n 900 °C heet worden — met zijn pluizige kraag koelt hij zichzelf af",
    "Tip: maak een aparte ruilmap — stop je dubbele kaarten erin, handig op de beurs",
@@ -241,7 +240,9 @@
    "Weetje: Flareon is net zo snel als Vaporeon — allebei basis-Speed 65; Jolteon is met 130 twee keer zo snel",
    "Tip: neem een harde map mee naar de beurs — zo blijven je geruilde kaarten heel in je rugzak op weg naar huis",
    "Weetje: Flareon is deels vos, deels leeuw — zijn ontwerp lijkt geïnspireerd op vossen, leeuwen en langharige katten",
-   "Tip: maak een Eeveelution-pagina — een 9-vakjespagina past precies: Eevee plus alle 8 evoluties"
+   "Tip: maak een Eeveelution-pagina — een 9-vakjespagina past precies: Eevee plus alle 8 evoluties",
+   "Weetje: wie heeft Flareon bedacht? — Game Freak-ontwerper Motofumi Fujiwara tekende hem voor de eerste games",
+   "Tip: sleeve een topkaart meteen — schuif hem direct na het openen in een hoesje, vóór hij over tafel glijdt"
   ],
   "kaarten": [
    "Flareon ex – Prismatic Evolutions 146/131",
@@ -286,7 +287,8 @@
    "Glaceon LV.X – Majestic Dawn 98/100",
    "Flareon – Legendary Collection 10/110",
    "Sylveon ex – Surging Sparks 086/191",
-   "Jolteon ☆ – EX Power Keepers 101/108"
+   "Jolteon ☆ – EX Power Keepers 101/108",
+   "Espeon VMAX – Fusion Strike 270/264"
   ]
  }
 }
