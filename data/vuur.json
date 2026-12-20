@@ -1,12 +1,12 @@
 {
- "bijgewerkt": "19 dec 2026",
+ "bijgewerkt": "20 dec 2026",
  "quote": {
   "tekst": "Everything I did as a kid is kind of rolled into one—that's what Pokémon is.",
   "wie": "Satoshi Tajiri, bedenker van Pokémon, interview met TIME (1999)"
  },
  "aftellen": {
-  "titel": "Pokémon Beurs Etten-Leur",
-  "datum": "2026-12-19"
+  "titel": "Xclusive Collectors Kerstspecial",
+  "datum": "2026-12-26"
  },
  "secties": [
   {
@@ -35,11 +35,6 @@
   {
    "id": "beurs",
    "items": [
-    {
-     "datum": "2026-12-19",
-     "titel": "Pokémon Beurs Etten-Leur",
-     "sub": "Etten-Leur · De Grauwe Polder · 10:00–16:00"
-    },
     {
      "datum": "2026-12-20",
      "titel": "Antwerp Card Fest Kersteditie",
@@ -85,12 +80,6 @@
   {
    "id": "gaming",
    "items": [
-    {
-     "datum": "2026-12-15",
-     "tot": "2026-12-19",
-     "titel": "s&box wordt gratis",
-     "sub": "Facepunch: 5 dagen uitgesteld, vanaf 15 dec gratis op Steam"
-    },
     {
      "datum": "2026-12-17",
      "tot": "2027-01-04",
