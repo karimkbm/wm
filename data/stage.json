@@ -1,8 +1,8 @@
 {
- "bijgewerkt": "20 dec 2026",
+ "bijgewerkt": "21 dec 2026",
  "quote": {
-  "tekst": "Rather than focusing on not messing up, I'm trying to enjoy the moment on stage more.",
-  "wie": "Jungwon (ENHYPEN), interview met BuzzFeed News (2021)"
+  "tekst": "I appreciate both compliments and criticism, but I don't want either one to decide who I am.",
+  "wie": "Yeonjun (TXT), interview met Wonderland (2026)"
  },
  "aftellen": {
   "titel": "SBS Gayo Daejeon",
@@ -72,12 +72,6 @@
    "id": "tour",
    "items": [
     {
-     "datum": "2026-12-19",
-     "tot": "2026-12-20",
-     "titel": "TXT · Fukuoka",
-     "sub": "Japan, STEAL THE WIND"
-    },
-    {
      "datum": "2026-12-26",
      "tot": "2026-12-27",
      "titel": "ENHYPEN · Nagoya",
@@ -93,12 +87,23 @@
      "tot": "2027-01-02",
      "titel": "Stray Kids · Seoul",
      "sub": "Zuid-Korea, Gocheok Sky Dome, RUN IT"
+    },
+    {
+     "datum": "2027-01-07",
+     "tot": "2027-01-08",
+     "titel": "TXT · Tokio",
+     "sub": "Japan, Tokyo Dome, STEAL THE WIND"
     }
    ]
   },
   {
    "id": "jarig",
    "items": [
+    {
+     "datum": "2027-01-15",
+     "titel": "EVAN",
+     "sub": "solo"
+    },
     {
      "datum": "2027-01-21",
      "titel": "Ohyul",
@@ -123,11 +128,11 @@
   }
  ],
  "nummer": {
-  "titel": "Drunk-Dazed",
-  "artiest": "ENHYPEN",
-  "album": "BORDER : CARNIVAL",
-  "jaar": "2021",
-  "over": "Pop-rocknummer over hoe overweldigend en spannend de nieuwe wereld voelde waarin ENHYPEN na hun debuut belandde. Het titelnummer van hun tweede EP."
+  "titel": "Ditto",
+  "artiest": "NewJeans",
+  "album": "OMG (single album)",
+  "jaar": "2022",
+  "over": "Girlgroup die in 2022 debuteerde. Een dromerig winternummer over een dierbare vriendschap en hopen dat de ander hetzelfde voelt. Stond een record van 13 weken op 1 in Korea."
  },
  "gehad": {
   "quotes": [
@@ -193,7 +198,8 @@
    "Your voices matter, your ideas matter, and your feelings matter.",
    "I felt like I had rediscovered my reason for being on stage.",
    "There's nothing more fun than performing.",
-   "Rather than focusing on not messing up, I'm trying to enjoy the moment on stage more."
+   "Rather than focusing on not messing up, I'm trying to enjoy the moment on stage more.",
+   "I appreciate both compliments and criticism, but I don't want either one to decide who I am."
   ],
   "nummers": [
    "Masterpiece – LNGSHOT",
@@ -254,7 +260,8 @@
    "LILAC – IU",
    "Irreplaceable – Stray Kids",
    "Teddy Bear – STAYC",
-   "Drunk-Dazed – ENHYPEN"
+   "Drunk-Dazed – ENHYPEN",
+   "Ditto – NewJeans"
   ]
  }
 }
