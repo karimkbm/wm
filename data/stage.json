@@ -1,8 +1,8 @@
 {
- "bijgewerkt": "21 dec 2026",
+ "bijgewerkt": "22 dec 2026",
  "quote": {
-  "tekst": "I appreciate both compliments and criticism, but I don't want either one to decide who I am.",
-  "wie": "Yeonjun (TXT), interview met Wonderland (2026)"
+  "tekst": "I believe the bigger the dream, the bigger the pieces when it breaks, so I'm going to dream big.",
+  "wie": "Taehyun (TXT), interview met The Korea Herald (2025)"
  },
  "aftellen": {
   "titel": "SBS Gayo Daejeon",
@@ -12,12 +12,6 @@
   {
    "id": "nieuw",
    "items": [
-    {
-     "datum": "2026-12-17",
-     "tot": "2026-12-21",
-     "titel": "Stray Kids: SKZ-REPLAY 2026 Pt.2",
-     "sub": "21 nummers, met het nieuwe titelnummer 'Irreplaceable'"
-    },
     {
      "datum": "2026-12-24",
      "tot": "2026-12-25",
@@ -128,11 +122,11 @@
   }
  ],
  "nummer": {
-  "titel": "Ditto",
-  "artiest": "NewJeans",
-  "album": "OMG (single album)",
-  "jaar": "2022",
-  "over": "Girlgroup die in 2022 debuteerde. Een dromerig winternummer over een dierbare vriendschap en hopen dat de ander hetzelfde voelt. Stond een record van 13 weken op 1 in Korea."
+  "titel": "Over The Moon",
+  "artiest": "TXT (TOMORROW X TOGETHER)",
+  "album": "The Star Chapter: SANCTUARY (EP)",
+  "jaar": "2024",
+  "over": "Gaat over het blije, spannende en zenuwachtige gevoel van verliefd zijn en hopen op een gelukkig einde. Mix van rustige R&B-coupletten en stevige rockrefreinen."
  },
  "gehad": {
   "quotes": [
@@ -199,7 +193,8 @@
    "I felt like I had rediscovered my reason for being on stage.",
    "There's nothing more fun than performing.",
    "Rather than focusing on not messing up, I'm trying to enjoy the moment on stage more.",
-   "I appreciate both compliments and criticism, but I don't want either one to decide who I am."
+   "I appreciate both compliments and criticism, but I don't want either one to decide who I am.",
+   "I believe the bigger the dream, the bigger the pieces when it breaks, so I'm going to dream big."
   ],
   "nummers": [
    "Masterpiece – LNGSHOT",
@@ -261,7 +256,8 @@
    "Irreplaceable – Stray Kids",
    "Teddy Bear – STAYC",
    "Drunk-Dazed – ENHYPEN",
-   "Ditto – NewJeans"
+   "Ditto – NewJeans",
+   "Over The Moon – TXT (TOMORROW X TOGETHER)"
   ]
  }
 }
