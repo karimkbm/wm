@@ -1,8 +1,8 @@
 {
- "bijgewerkt": "23 dec 2026",
+ "bijgewerkt": "24 dec 2026",
  "quote": {
-  "tekst": "It's not cool to pretend to be mature just to fit your biological age.",
-  "wie": "Bang Chan (Stray Kids), interview met Harper's Bazaar Singapore (2025)"
+  "tekst": "I think destiny is what brought us seven members together.",
+  "wie": "Sunghoon (ENHYPEN), interview met NME (2023)"
  },
  "aftellen": {
   "titel": "SBS Gayo Daejeon",
@@ -17,6 +17,11 @@
      "tot": "2026-12-25",
      "titel": "SBS Gayo Daejeon",
      "sub": "TXT, Yeonjun (ook presentator), Stray Kids en EVAN"
+    },
+    {
+     "datum": "2026-12-31",
+     "titel": "MBC Gayo Daejejeon",
+     "sub": "Stray Kids, ENHYPEN, TXT, LNGSHOT en Yeonjun"
     },
     {
      "titel": "ENHYPEN: eerste show in het Midden-Oosten",
@@ -122,11 +127,11 @@
   }
  ],
  "nummer": {
-  "titel": "Welcome to the Show",
-  "artiest": "DAY6",
-  "album": "Fourever (EP)",
-  "jaar": "2024",
-  "over": "Een warme dankjewel aan de mensen die hand in hand met je op het podium van het leven staan. DAY6 is een K-popband met echte instrumenten; het nummer won een Golden Disc Award."
+  "titel": "Moonwalkin'",
+  "artiest": "LNGSHOT",
+  "album": "Shot Callers (EP)",
+  "jaar": "2026",
+  "over": "Het debuutnummer van LNGSHOT gebruikt de moonwalk van Michael Jackson als beeld voor jongeren die blijven doorgaan, ook als ze niet weten wat er komt. De leden schreven zelf mee."
  },
  "gehad": {
   "quotes": [
@@ -195,7 +200,8 @@
    "Rather than focusing on not messing up, I'm trying to enjoy the moment on stage more.",
    "I appreciate both compliments and criticism, but I don't want either one to decide who I am.",
    "I believe the bigger the dream, the bigger the pieces when it breaks, so I'm going to dream big.",
-   "It's not cool to pretend to be mature just to fit your biological age."
+   "It's not cool to pretend to be mature just to fit your biological age.",
+   "I think destiny is what brought us seven members together."
   ],
   "nummers": [
    "Masterpiece – LNGSHOT",
@@ -259,7 +265,8 @@
    "Drunk-Dazed – ENHYPEN",
    "Ditto – NewJeans",
    "Over The Moon – TXT (TOMORROW X TOGETHER)",
-   "Welcome to the Show – DAY6"
+   "Welcome to the Show – DAY6",
+   "Moonwalkin' – LNGSHOT"
   ]
  }
 }
