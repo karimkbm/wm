@@ -1,272 +1,274 @@
 {
- "bijgewerkt": "24 dec 2026",
- "quote": {
-  "tekst": "I think destiny is what brought us seven members together.",
-  "wie": "Sunghoon (ENHYPEN), interview met NME (2023)"
- },
- "aftellen": {
-  "titel": "SBS Gayo Daejeon",
-  "datum": "2026-12-24"
- },
- "secties": [
-  {
-   "id": "nieuw",
-   "items": [
-    {
-     "datum": "2026-12-24",
-     "tot": "2026-12-25",
-     "titel": "SBS Gayo Daejeon",
-     "sub": "TXT, Yeonjun (ook presentator), Stray Kids en EVAN"
-    },
-    {
-     "datum": "2026-12-31",
-     "titel": "MBC Gayo Daejejeon",
-     "sub": "Stray Kids, ENHYPEN, TXT, LNGSHOT en Yeonjun"
-    },
-    {
-     "titel": "ENHYPEN: eerste show in het Midden-Oosten",
-     "sub": "2 april 2027 in Etihad Arena, Abu Dhabi"
-    },
-    {
-     "titel": "Lee Know: soloalbum begin 2027",
-     "sub": "het Stray Kids-lid brengt een eigen album uit en ontmoet fans"
-    },
-    {
-     "titel": "ENHYPEN op festival Mad Cool 2027",
-     "sub": "9 juli 2027 in Madrid, Spanje"
-    }
-   ]
+  "bijgewerkt": "25 dec 2026",
+  "quote": {
+    "tekst": "Our name, TOMORROW X TOGETHER means that we have all gathered under one dream to build a better tomorrow.",
+    "wie": "Soobin (TXT), interview met Dazed (2021)"
   },
-  {
-   "id": "concert",
-   "items": [
-    {
-     "datum": "2027-03-02",
-     "titel": "ENHYPEN · BLOOD SAGA",
-     "sub": "Ziggo Dome, Amsterdam"
-    },
-    {
-     "datum": "2027-06-10",
-     "titel": "TXT · STEAL THE WIND",
-     "sub": "Amsterdam"
-    },
-    {
-     "datum": "2027-06-12",
-     "titel": "TXT · STEAL THE WIND",
-     "sub": "Antwerpen"
-    },
-    {
-     "datum": "2027-06-14",
-     "titel": "TXT · STEAL THE WIND",
-     "sub": "Keulen"
-    },
-    {
-     "datum": "2027-07-27",
-     "titel": "Stray Kids · RUN IT",
-     "sub": "GelreDome, Arnhem"
-    }
-   ]
+  "aftellen": {
+    "titel": "MBC Gayo Daejejeon",
+    "datum": "2026-12-31"
   },
-  {
-   "id": "tour",
-   "items": [
+  "secties": [
     {
-     "datum": "2026-12-26",
-     "tot": "2026-12-27",
-     "titel": "ENHYPEN · Nagoya",
-     "sub": "Japan, Vantelin Dome Nagoya"
+      "id": "nieuw",
+      "items": [
+        {
+          "datum": "2026-12-24",
+          "tot": "2026-12-25",
+          "titel": "SBS Gayo Daejeon",
+          "sub": "TXT, Yeonjun (ook presentator), Stray Kids en EVAN"
+        },
+        {
+          "datum": "2026-12-31",
+          "titel": "MBC Gayo Daejejeon",
+          "sub": "Stray Kids, ENHYPEN, TXT, LNGSHOT en Yeonjun"
+        },
+        {
+          "titel": "ENHYPEN: eerste show in het Midden-Oosten",
+          "sub": "2 april 2027 in Etihad Arena, Abu Dhabi"
+        },
+        {
+          "titel": "Lee Know: soloalbum begin 2027",
+          "sub": "het Stray Kids-lid brengt een eigen album uit en ontmoet fans"
+        },
+        {
+          "titel": "ENHYPEN op festival Mad Cool 2027",
+          "sub": "9 juli 2027 in Madrid, Spanje"
+        }
+      ]
     },
     {
-     "datum": "2026-12-30",
-     "titel": "ENHYPEN · Chiba",
-     "sub": "Japan, COUNTDOWN JAPAN 26/27, Makuhari Messe"
+      "id": "concert",
+      "items": [
+        {
+          "datum": "2027-03-02",
+          "titel": "ENHYPEN · BLOOD SAGA",
+          "sub": "Ziggo Dome, Amsterdam"
+        },
+        {
+          "datum": "2027-06-10",
+          "titel": "TXT · STEAL THE WIND",
+          "sub": "Amsterdam"
+        },
+        {
+          "datum": "2027-06-12",
+          "titel": "TXT · STEAL THE WIND",
+          "sub": "Antwerpen"
+        },
+        {
+          "datum": "2027-06-14",
+          "titel": "TXT · STEAL THE WIND",
+          "sub": "Keulen"
+        },
+        {
+          "datum": "2027-07-27",
+          "titel": "Stray Kids · RUN IT",
+          "sub": "GelreDome, Arnhem"
+        }
+      ]
     },
     {
-     "datum": "2027-01-01",
-     "tot": "2027-01-02",
-     "titel": "Stray Kids · Seoul",
-     "sub": "Zuid-Korea, Gocheok Sky Dome, RUN IT"
+      "id": "tour",
+      "items": [
+        {
+          "datum": "2026-12-26",
+          "tot": "2026-12-27",
+          "titel": "ENHYPEN · Nagoya",
+          "sub": "Japan, Vantelin Dome Nagoya"
+        },
+        {
+          "datum": "2026-12-30",
+          "titel": "ENHYPEN · Chiba",
+          "sub": "Japan, COUNTDOWN JAPAN 26/27, Makuhari Messe"
+        },
+        {
+          "datum": "2027-01-01",
+          "tot": "2027-01-02",
+          "titel": "Stray Kids · Seoul",
+          "sub": "Zuid-Korea, Gocheok Sky Dome, RUN IT"
+        },
+        {
+          "datum": "2027-01-07",
+          "tot": "2027-01-08",
+          "titel": "TXT · Tokio",
+          "sub": "Japan, Tokyo Dome, STEAL THE WIND"
+        }
+      ]
     },
     {
-     "datum": "2027-01-07",
-     "tot": "2027-01-08",
-     "titel": "TXT · Tokio",
-     "sub": "Japan, Tokyo Dome, STEAL THE WIND"
+      "id": "jarig",
+      "items": [
+        {
+          "datum": "2027-01-15",
+          "titel": "EVAN",
+          "sub": "solo"
+        },
+        {
+          "datum": "2027-01-21",
+          "titel": "Ohyul",
+          "sub": "LNGSHOT"
+        },
+        {
+          "datum": "2027-02-05",
+          "titel": "Taehyun",
+          "sub": "TXT"
+        },
+        {
+          "datum": "2027-02-08",
+          "titel": "I.N",
+          "sub": "Stray Kids"
+        },
+        {
+          "datum": "2027-02-09",
+          "titel": "Jungwon",
+          "sub": "ENHYPEN"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "id": "jarig",
-   "items": [
-    {
-     "datum": "2027-01-15",
-     "titel": "EVAN",
-     "sub": "solo"
-    },
-    {
-     "datum": "2027-01-21",
-     "titel": "Ohyul",
-     "sub": "LNGSHOT"
-    },
-    {
-     "datum": "2027-02-05",
-     "titel": "Taehyun",
-     "sub": "TXT"
-    },
-    {
-     "datum": "2027-02-08",
-     "titel": "I.N",
-     "sub": "Stray Kids"
-    },
-    {
-     "datum": "2027-02-09",
-     "titel": "Jungwon",
-     "sub": "ENHYPEN"
-    }
-   ]
-  }
- ],
- "nummer": {
-  "titel": "Moonwalkin'",
-  "artiest": "LNGSHOT",
-  "album": "Shot Callers (EP)",
-  "jaar": "2026",
-  "over": "Het debuutnummer van LNGSHOT gebruikt de moonwalk van Michael Jackson als beeld voor jongeren die blijven doorgaan, ook als ze niet weten wat er komt. De leden schreven zelf mee."
- },
- "gehad": {
-  "quotes": [
-   "Je hoeft niet perfect te zijn om te schitteren. Gewoon jezelf is al genoeg licht.",
-   "I want to hear your voice, and I want to hear your conviction.",
-   "We have learned to love ourselves, so now I urge you to 'speak yourself.'",
-   "I have also learned that I should try to love myself a bit more.",
-   "We're grateful that we are still doing shows and people come to see us and we're proud to have come this far.",
-   "I'm always trying really hard to show the best version of myself when I'm performing.",
-   "We're a group, so that's how we work. Together.",
-   "I think I'll keep exploring different sides of myself rather than trying to fit into one label.",
-   "I have learnt that I am nothing without the Kids.",
-   "I never really thought that I was good at singing or rap or dancing. It's something that I practiced.",
-   "I thank a lot of people, not only around me, but also fans globally for helping me learn to love myself.",
-   "We're determined to challenge ourselves and push boundaries.",
-   "I wanted people to see me exactly as I am.",
-   "I still feel nervous, shaky, hopeful, and excited for the stage.",
-   "Seeing how people connect with my music in their own way made everything feel worth it.",
-   "I think that in order to not fall behind, I have to keep working hard.",
-   "I hope this song reminds people that it's okay to keep going at their own pace.",
-   "The fact that all five members are always together to this day seems like a miracle to me.",
-   "But them showing me love teaches me that I can be more confident in myself.",
-   "To me, it's about believing in yourself and continuing to move forward.",
-   "We want to continue to express our honest thoughts and relate to one another through our music.",
-   "I will never take anything for granted and keep on doing my best.",
-   "If we make mistakes, we grow together.",
-   "Even if we're unsure if we can pull it off, we can if we just go for it.",
-   "There is always a safe choice, but the reason we do experimental things is because it's more fun.",
-   "It's the small efforts I've built up, day by day, that have brought me to where I am now.",
-   "We still have that same heat and passion for the stage.",
-   "As time goes by, I think the chemistry between our seven just gets better.",
-   "As I continue making music, I think I'll find the version of myself that is most true to who I am.",
-   "I'm talking about me becoming a better person who goes further as a human being.",
-   "Because we've been together for so long, we understand each other.",
-   "I just tried to make something that really feels like me, and I hope that comes through.",
-   "I want us to be remembered as a group that can pull off any concept.",
-   "Thanks to them, I am able to keep my freckles.",
-   "Each member, with their own difference, can put their own style inside of their own lines.",
-   "I can't believe the moment I've been dreaming of is finally coming true.",
-   "I don't have any regrets because I'm doing the job I want to.",
-   "I hope that one day Stray Kids will become a genre itself.",
-   "We want to keep doing things our own way and establish our own signature sound.",
-   "We still need to rise nine more steps to get to 10.",
-   "I'd rather keep growing and let my music and performances speak for themselves.",
-   "So, instead of imitating someone else, I just acted like myself.",
-   "His biggest advice he tells us is to always stay humble and true to who we are.",
-   "I wanted to give out the amount of love that I receive from my fans.",
-   "The dream that we all have together hasn't changed at all.",
-   "Even though it wasn't a huge outdoor stage, it made me realize that we can create our own stage wherever we are.",
-   "The great thing about practising is that there's a sense of pride when you face a wall and overcome it.",
-   "Everyone reaches their goals at a different pace, so I just hope they keep working hard and stay in it for the long run.",
-   "We are on our way to looking for our own answers in being artists and as individuals.",
-   "The amount of joy I derive from doing this is way higher than the amount of difficulty.",
-   "There isn't one right or official path for idols—there's a lot you can only learn as you go.",
-   "The fact that we are running towards something all together, that itself is like a goal that should be a standard.",
-   "The fact that you always get a new tomorrow seemed like another miracle to us.",
-   "It's almost like five percent talent and 95 percent effort.",
-   "Our goal isn't just to be the first — it's to keep growing and reaching even greater heights.",
-   "I'd define myself as someone who always gives my all.",
-   "Balancing the two different sides of you is really important, but it's also really hard.",
-   "Don't worry too much. You're a lot stronger than you think, and you are going to do incredible things.",
-   "It's better to be kind and to create positive energy as an idol and as a person.",
-   "Your voices matter, your ideas matter, and your feelings matter.",
-   "I felt like I had rediscovered my reason for being on stage.",
-   "There's nothing more fun than performing.",
-   "Rather than focusing on not messing up, I'm trying to enjoy the moment on stage more.",
-   "I appreciate both compliments and criticism, but I don't want either one to decide who I am.",
-   "I believe the bigger the dream, the bigger the pieces when it breaks, so I'm going to dream big.",
-   "It's not cool to pretend to be mature just to fit your biological age.",
-   "I think destiny is what brought us seven members together."
   ],
-  "nummers": [
-   "Masterpiece – LNGSHOT",
-   "Ride or Die – EVAN",
-   "Magnetic – ILLIT",
-   "Kitsch – IVE",
-   "MIROH – Stray Kids",
-   "FEARLESS – LE SSERAFIM",
-   "Crown – TXT (TOMORROW X TOGETHER)",
-   "Left & Right – SEVENTEEN",
-   "Given-Taken – ENHYPEN",
-   "Feel Special – TWICE",
-   "God's Menu – Stray Kids",
-   "Get A Guitar – RIIZE",
-   "GGUM – Yeonjun (TXT)",
-   "Supernova – aespa",
-   "Future Perfect (Pass the MIC) – ENHYPEN",
-   "WANNABE – ITZY",
-   "Thunderous – Stray Kids",
-   "plot twist – TWS",
-   "Blue Hour – TXT (TOMORROW X TOGETHER)",
-   "Bananas – LNGSHOT",
-   "In Bloom – ZEROBASEONE",
-   "Levanter – Stray Kids",
-   "Hello Future – NCT DREAM",
-   "9 and Three Quarters (Run Away) – TXT (TOMORROW X TOGETHER)",
-   "Earth, Wind & Fire – BOYNEXTDOOR",
-   "Angel Bite – TXT (TOMORROW X TOGETHER)",
-   "The Chase – Hearts2Hearts",
-   "MANIAC – Stray Kids",
-   "I Want You – ENHYPEN",
-   "Feel My Rhythm – Red Velvet",
-   "Talk to You – Yeonjun (TXT)",
-   "I DO ME – KiiiKiii",
-   "Sugar Rush Ride – TXT (TOMORROW X TOGETHER)",
-   "O.O – NMIXX",
-   "SUIATSU – Stray Kids",
-   "WONDERLAND – ATEEZ",
-   "Chasing That Feeling – TXT (TOMORROW X TOGETHER)",
-   "SHEESH – BABYMONSTER",
-   "Tamed-Dashed – ENHYPEN",
-   "Kick It – NCT 127",
-   "S-Class – Stray Kids",
-   "Queencard – (G)I-DLE",
-   "FOR.EVER – Seungmin (Stray Kids)",
-   "What You Want – CORTIS",
-   "Chk Chk Boom – Stray Kids",
-   "WA DA DA – Kep1er",
-   "Blessed-Cursed – ENHYPEN",
-   "Cupid – FIFTY FIFTY",
-   "Deja Vu – TXT (TOMORROW X TOGETHER)",
-   "ANTIFRAGILE – LE SSERAFIM",
-   "My Pace – Stray Kids",
-   "Love Lee – AKMU",
-   "LO$ER=LO♡ER – TXT (TOMORROW X TOGETHER)",
-   "JIKJIN – TREASURE",
-   "District 9 – Stray Kids",
-   "LILAC – IU",
-   "Irreplaceable – Stray Kids",
-   "Teddy Bear – STAYC",
-   "Drunk-Dazed – ENHYPEN",
-   "Ditto – NewJeans",
-   "Over The Moon – TXT (TOMORROW X TOGETHER)",
-   "Welcome to the Show – DAY6",
-   "Moonwalkin' – LNGSHOT"
-  ]
- }
+  "nummer": {
+    "titel": "Girls Never Die",
+    "artiest": "tripleS",
+    "album": "ASSEMBLE24",
+    "jaar": "2024",
+    "over": "tripleS is een girlgroup met 24 leden. Het nummer gaat over moeilijkheden overwinnen door niet bang te zijn jezelf uit te dagen. Hun eerste muziekshow-winst."
+  },
+  "gehad": {
+    "quotes": [
+      "Je hoeft niet perfect te zijn om te schitteren. Gewoon jezelf is al genoeg licht.",
+      "I want to hear your voice, and I want to hear your conviction.",
+      "We have learned to love ourselves, so now I urge you to 'speak yourself.'",
+      "I have also learned that I should try to love myself a bit more.",
+      "We're grateful that we are still doing shows and people come to see us and we're proud to have come this far.",
+      "I'm always trying really hard to show the best version of myself when I'm performing.",
+      "We're a group, so that's how we work. Together.",
+      "I think I'll keep exploring different sides of myself rather than trying to fit into one label.",
+      "I have learnt that I am nothing without the Kids.",
+      "I never really thought that I was good at singing or rap or dancing. It's something that I practiced.",
+      "I thank a lot of people, not only around me, but also fans globally for helping me learn to love myself.",
+      "We're determined to challenge ourselves and push boundaries.",
+      "I wanted people to see me exactly as I am.",
+      "I still feel nervous, shaky, hopeful, and excited for the stage.",
+      "Seeing how people connect with my music in their own way made everything feel worth it.",
+      "I think that in order to not fall behind, I have to keep working hard.",
+      "I hope this song reminds people that it's okay to keep going at their own pace.",
+      "The fact that all five members are always together to this day seems like a miracle to me.",
+      "But them showing me love teaches me that I can be more confident in myself.",
+      "To me, it's about believing in yourself and continuing to move forward.",
+      "We want to continue to express our honest thoughts and relate to one another through our music.",
+      "I will never take anything for granted and keep on doing my best.",
+      "If we make mistakes, we grow together.",
+      "Even if we're unsure if we can pull it off, we can if we just go for it.",
+      "There is always a safe choice, but the reason we do experimental things is because it's more fun.",
+      "It's the small efforts I've built up, day by day, that have brought me to where I am now.",
+      "We still have that same heat and passion for the stage.",
+      "As time goes by, I think the chemistry between our seven just gets better.",
+      "As I continue making music, I think I'll find the version of myself that is most true to who I am.",
+      "I'm talking about me becoming a better person who goes further as a human being.",
+      "Because we've been together for so long, we understand each other.",
+      "I just tried to make something that really feels like me, and I hope that comes through.",
+      "I want us to be remembered as a group that can pull off any concept.",
+      "Thanks to them, I am able to keep my freckles.",
+      "Each member, with their own difference, can put their own style inside of their own lines.",
+      "I can't believe the moment I've been dreaming of is finally coming true.",
+      "I don't have any regrets because I'm doing the job I want to.",
+      "I hope that one day Stray Kids will become a genre itself.",
+      "We want to keep doing things our own way and establish our own signature sound.",
+      "We still need to rise nine more steps to get to 10.",
+      "I'd rather keep growing and let my music and performances speak for themselves.",
+      "So, instead of imitating someone else, I just acted like myself.",
+      "His biggest advice he tells us is to always stay humble and true to who we are.",
+      "I wanted to give out the amount of love that I receive from my fans.",
+      "The dream that we all have together hasn't changed at all.",
+      "Even though it wasn't a huge outdoor stage, it made me realize that we can create our own stage wherever we are.",
+      "The great thing about practising is that there's a sense of pride when you face a wall and overcome it.",
+      "Everyone reaches their goals at a different pace, so I just hope they keep working hard and stay in it for the long run.",
+      "We are on our way to looking for our own answers in being artists and as individuals.",
+      "The amount of joy I derive from doing this is way higher than the amount of difficulty.",
+      "There isn't one right or official path for idols—there's a lot you can only learn as you go.",
+      "The fact that we are running towards something all together, that itself is like a goal that should be a standard.",
+      "The fact that you always get a new tomorrow seemed like another miracle to us.",
+      "It's almost like five percent talent and 95 percent effort.",
+      "Our goal isn't just to be the first — it's to keep growing and reaching even greater heights.",
+      "I'd define myself as someone who always gives my all.",
+      "Balancing the two different sides of you is really important, but it's also really hard.",
+      "Don't worry too much. You're a lot stronger than you think, and you are going to do incredible things.",
+      "It's better to be kind and to create positive energy as an idol and as a person.",
+      "Your voices matter, your ideas matter, and your feelings matter.",
+      "I felt like I had rediscovered my reason for being on stage.",
+      "There's nothing more fun than performing.",
+      "Rather than focusing on not messing up, I'm trying to enjoy the moment on stage more.",
+      "I appreciate both compliments and criticism, but I don't want either one to decide who I am.",
+      "I believe the bigger the dream, the bigger the pieces when it breaks, so I'm going to dream big.",
+      "It's not cool to pretend to be mature just to fit your biological age.",
+      "I think destiny is what brought us seven members together.",
+      "Our name, TOMORROW X TOGETHER means that we have all gathered under one dream to build a better tomorrow."
+    ],
+    "nummers": [
+      "Masterpiece – LNGSHOT",
+      "Ride or Die – EVAN",
+      "Magnetic – ILLIT",
+      "Kitsch – IVE",
+      "MIROH – Stray Kids",
+      "FEARLESS – LE SSERAFIM",
+      "Crown – TXT (TOMORROW X TOGETHER)",
+      "Left & Right – SEVENTEEN",
+      "Given-Taken – ENHYPEN",
+      "Feel Special – TWICE",
+      "God's Menu – Stray Kids",
+      "Get A Guitar – RIIZE",
+      "GGUM – Yeonjun (TXT)",
+      "Supernova – aespa",
+      "Future Perfect (Pass the MIC) – ENHYPEN",
+      "WANNABE – ITZY",
+      "Thunderous – Stray Kids",
+      "plot twist – TWS",
+      "Blue Hour – TXT (TOMORROW X TOGETHER)",
+      "Bananas – LNGSHOT",
+      "In Bloom – ZEROBASEONE",
+      "Levanter – Stray Kids",
+      "Hello Future – NCT DREAM",
+      "9 and Three Quarters (Run Away) – TXT (TOMORROW X TOGETHER)",
+      "Earth, Wind & Fire – BOYNEXTDOOR",
+      "Angel Bite – TXT (TOMORROW X TOGETHER)",
+      "The Chase – Hearts2Hearts",
+      "MANIAC – Stray Kids",
+      "I Want You – ENHYPEN",
+      "Feel My Rhythm – Red Velvet",
+      "Talk to You – Yeonjun (TXT)",
+      "I DO ME – KiiiKiii",
+      "Sugar Rush Ride – TXT (TOMORROW X TOGETHER)",
+      "O.O – NMIXX",
+      "SUIATSU – Stray Kids",
+      "WONDERLAND – ATEEZ",
+      "Chasing That Feeling – TXT (TOMORROW X TOGETHER)",
+      "SHEESH – BABYMONSTER",
+      "Tamed-Dashed – ENHYPEN",
+      "Kick It – NCT 127",
+      "S-Class – Stray Kids",
+      "Queencard – (G)I-DLE",
+      "FOR.EVER – Seungmin (Stray Kids)",
+      "What You Want – CORTIS",
+      "Chk Chk Boom – Stray Kids",
+      "WA DA DA – Kep1er",
+      "Blessed-Cursed – ENHYPEN",
+      "Cupid – FIFTY FIFTY",
+      "Deja Vu – TXT (TOMORROW X TOGETHER)",
+      "ANTIFRAGILE – LE SSERAFIM",
+      "My Pace – Stray Kids",
+      "Love Lee – AKMU",
+      "LO$ER=LO♡ER – TXT (TOMORROW X TOGETHER)",
+      "JIKJIN – TREASURE",
+      "District 9 – Stray Kids",
+      "LILAC – IU",
+      "Irreplaceable – Stray Kids",
+      "Teddy Bear – STAYC",
+      "Drunk-Dazed – ENHYPEN",
+      "Ditto – NewJeans",
+      "Over The Moon – TXT (TOMORROW X TOGETHER)",
+      "Welcome to the Show – DAY6",
+      "Moonwalkin' – LNGSHOT",
+      "Girls Never Die – tripleS"
+    ]
+  }
 }
