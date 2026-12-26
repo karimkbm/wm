@@ -1,8 +1,8 @@
 {
-  "bijgewerkt": "25 dec 2026",
+  "bijgewerkt": "26 dec 2026",
   "quote": {
-    "tekst": "Our name, TOMORROW X TOGETHER means that we have all gathered under one dream to build a better tomorrow.",
-    "wie": "Soobin (TXT), interview met Dazed (2021)"
+    "tekst": "I just do my best to make the most out of the voice I have.",
+    "wie": "Jake (ENHYPEN), interview met Weverse Magazine"
   },
   "aftellen": {
     "titel": "MBC Gayo Daejejeon",
@@ -12,12 +12,6 @@
     {
       "id": "nieuw",
       "items": [
-        {
-          "datum": "2026-12-24",
-          "tot": "2026-12-25",
-          "titel": "SBS Gayo Daejeon",
-          "sub": "TXT, Yeonjun (ook presentator), Stray Kids en EVAN"
-        },
         {
           "datum": "2026-12-31",
           "titel": "MBC Gayo Daejejeon",
@@ -127,11 +121,11 @@
     }
   ],
   "nummer": {
-    "titel": "Girls Never Die",
-    "artiest": "tripleS",
-    "album": "ASSEMBLE24",
-    "jaar": "2024",
-    "over": "tripleS is een girlgroup met 24 leden. Het nummer gaat over moeilijkheden overwinnen door niet bang te zijn jezelf uit te dagen. Hun eerste muziekshow-winst."
+    "titel": "Polaroid Love",
+    "artiest": "ENHYPEN",
+    "album": "DIMENSION : ANSWER",
+    "jaar": "2022",
+    "over": "Een luchtig nummer dat een prille verliefdheid vergelijkt met een polaroidfoto: een herinnering die steeds mooier wordt. Werd een virale hit op TikTok."
   },
   "gehad": {
     "quotes": [
@@ -202,7 +196,8 @@
       "I believe the bigger the dream, the bigger the pieces when it breaks, so I'm going to dream big.",
       "It's not cool to pretend to be mature just to fit your biological age.",
       "I think destiny is what brought us seven members together.",
-      "Our name, TOMORROW X TOGETHER means that we have all gathered under one dream to build a better tomorrow."
+      "Our name, TOMORROW X TOGETHER means that we have all gathered under one dream to build a better tomorrow.",
+      "I just do my best to make the most out of the voice I have."
     ],
     "nummers": [
       "Masterpiece – LNGSHOT",
@@ -268,7 +263,8 @@
       "Over The Moon – TXT (TOMORROW X TOGETHER)",
       "Welcome to the Show – DAY6",
       "Moonwalkin' – LNGSHOT",
-      "Girls Never Die – tripleS"
+      "Girls Never Die – tripleS",
+      "Polaroid Love – ENHYPEN"
     ]
   }
 }
