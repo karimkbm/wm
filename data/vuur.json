@@ -1,12 +1,12 @@
 {
-  "bijgewerkt": "26 dec 2026",
+  "bijgewerkt": "27 dec 2026",
   "quote": {
     "tekst": "Everything I did as a kid is kind of rolled into one—that's what Pokémon is.",
     "wie": "Satoshi Tajiri, bedenker van Pokémon, interview met TIME (1999)"
   },
   "aftellen": {
-    "titel": "Xclusive Collectors Kerstspecial",
-    "datum": "2026-12-26"
+    "titel": "Flanders Card Expo",
+    "datum": "2027-01-02"
   },
   "secties": [
     {
@@ -35,11 +35,6 @@
     {
       "id": "beurs",
       "items": [
-        {
-          "datum": "2026-12-26",
-          "titel": "Xclusive Collectors Kerstspecial",
-          "sub": "Rosmalen · Autotron · 11:00–16:00"
-        },
         {
           "datum": "2027-01-02",
           "tot": "2027-01-03",

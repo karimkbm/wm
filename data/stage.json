@@ -1,8 +1,8 @@
 {
-  "bijgewerkt": "26 dec 2026",
+  "bijgewerkt": "27 dec 2026",
   "quote": {
-    "tekst": "I just do my best to make the most out of the voice I have.",
-    "wie": "Jake (ENHYPEN), interview met Weverse Magazine"
+    "tekst": "I think we've been able to maintain an amazing team dynamic because everyone genuinely cares for one another.",
+    "wie": "Hueningkai (TXT), interview met Rolling Stone UK (2025)"
   },
   "aftellen": {
     "titel": "MBC Gayo Daejejeon",
@@ -121,11 +121,11 @@
     }
   ],
   "nummer": {
-    "titel": "Polaroid Love",
-    "artiest": "ENHYPEN",
-    "album": "DIMENSION : ANSWER",
-    "jaar": "2022",
-    "over": "Een luchtig nummer dat een prille verliefdheid vergelijkt met een polaroidfoto: een herinnering die steeds mooier wordt. Werd een virale hit op TikTok."
+    "titel": "I AM",
+    "artiest": "IVE",
+    "album": "I've IVE",
+    "jaar": "2023",
+    "over": "Gaat over je eigen weg kiezen met zelfvertrouwen en van jezelf houden, ook als je even verdwaald bent. Titelnummer van hun eerste volledige album; tekst mede door Kim Eana."
   },
   "gehad": {
     "quotes": [
@@ -197,7 +197,8 @@
       "It's not cool to pretend to be mature just to fit your biological age.",
       "I think destiny is what brought us seven members together.",
       "Our name, TOMORROW X TOGETHER means that we have all gathered under one dream to build a better tomorrow.",
-      "I just do my best to make the most out of the voice I have."
+      "I just do my best to make the most out of the voice I have.",
+      "I think we've been able to maintain an amazing team dynamic because everyone genuinely cares for one another."
     ],
     "nummers": [
       "Masterpiece – LNGSHOT",
@@ -264,7 +265,8 @@
       "Welcome to the Show – DAY6",
       "Moonwalkin' – LNGSHOT",
       "Girls Never Die – tripleS",
-      "Polaroid Love – ENHYPEN"
+      "Polaroid Love – ENHYPEN",
+      "I AM – IVE"
     ]
   }
 }
