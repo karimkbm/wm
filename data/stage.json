@@ -1,8 +1,8 @@
 {
-  "bijgewerkt": "27 dec 2026",
+  "bijgewerkt": "28 dec 2026",
   "quote": {
-    "tekst": "I think we've been able to maintain an amazing team dynamic because everyone genuinely cares for one another.",
-    "wie": "Hueningkai (TXT), interview met Rolling Stone UK (2025)"
+    "tekst": "We have really tightened the bond that we have with each other; we are all the same blood.",
+    "wie": "Bang Chan (Stray Kids), interview met Rolling Stone UK (2024)"
   },
   "aftellen": {
     "titel": "MBC Gayo Daejejeon",
@@ -65,12 +65,6 @@
       "id": "tour",
       "items": [
         {
-          "datum": "2026-12-26",
-          "tot": "2026-12-27",
-          "titel": "ENHYPEN · Nagoya",
-          "sub": "Japan, Vantelin Dome Nagoya"
-        },
-        {
           "datum": "2026-12-30",
           "titel": "ENHYPEN · Chiba",
           "sub": "Japan, COUNTDOWN JAPAN 26/27, Makuhari Messe"
@@ -86,6 +80,12 @@
           "tot": "2027-01-08",
           "titel": "TXT · Tokio",
           "sub": "Japan, Tokyo Dome, STEAL THE WIND"
+        },
+        {
+          "datum": "2027-01-21",
+          "tot": "2027-01-22",
+          "titel": "EVAN · Tokio",
+          "sub": "Japan, Toyota Arena Tokyo"
         }
       ]
     },
@@ -121,11 +121,11 @@
     }
   ],
   "nummer": {
-    "titel": "I AM",
-    "artiest": "IVE",
-    "album": "I've IVE",
+    "titel": "LALALALA",
+    "artiest": "Stray Kids",
+    "album": "樂-STAR (Rock-Star)",
     "jaar": "2023",
-    "over": "Gaat over je eigen weg kiezen met zelfvertrouwen en van jezelf houden, ook als je even verdwaald bent. Titelnummer van hun eerste volledige album; tekst mede door Kim Eana."
+    "over": "Een energiek feestnummer over genieten van het leven en door pijn heen plezier vinden in muziek. De titel 樂 ('rak', plezier) is een woordgrap op 'rock'; geschreven door 3RACHA."
   },
   "gehad": {
     "quotes": [
@@ -198,7 +198,8 @@
       "I think destiny is what brought us seven members together.",
       "Our name, TOMORROW X TOGETHER means that we have all gathered under one dream to build a better tomorrow.",
       "I just do my best to make the most out of the voice I have.",
-      "I think we've been able to maintain an amazing team dynamic because everyone genuinely cares for one another."
+      "I think we've been able to maintain an amazing team dynamic because everyone genuinely cares for one another.",
+      "We have really tightened the bond that we have with each other; we are all the same blood."
     ],
     "nummers": [
       "Masterpiece – LNGSHOT",
@@ -266,7 +267,8 @@
       "Moonwalkin' – LNGSHOT",
       "Girls Never Die – tripleS",
       "Polaroid Love – ENHYPEN",
-      "I AM – IVE"
+      "I AM – IVE",
+      "LALALALA – Stray Kids"
     ]
   }
 }
