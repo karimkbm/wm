@@ -1,8 +1,8 @@
 {
-  "bijgewerkt": "28 dec 2026",
+  "bijgewerkt": "29 dec 2026",
   "quote": {
-    "tekst": "Every individual matters. Every individual has a role to play. Every individual makes a difference.",
-    "wie": "Jane Goodall, natuuronderzoeker, in haar boek 'With Love' (1999)"
+    "tekst": "You don't have to be a fantastic hero to do certain things – to compete. You can be just an ordinary chap, sufficiently motivated to reach challenging goals.",
+    "wie": "Edmund Hillary, een van de eerste twee beklimmers van de Mount Everest (1953)"
   },
   "aftellen": {
     "titel": "Flanders Card Expo",
@@ -58,12 +58,12 @@
       "id": "flareon",
       "items": [
         {
-          "titel": "Weetje: Flareon is nummer 136",
-          "sub": "in de Pokédex staat hij direct na Vaporeon (134) en Jolteon (135)"
+          "titel": "Weetje: Flareon slaat het hardst",
+          "sub": "basis-Attack 130: de hoogste van alle Eeveelutions (Leafeon: 110)"
         },
         {
-          "titel": "Tip: loop eerst een rondje over de beurs",
-          "sub": "bekijk alle tafels vóór je ruilt, dan weet je waar de mooiste Flareons liggen"
+          "titel": "Tip: speel eens met je Flareons",
+          "sub": "bouw een simpel deckje en probeer zijn aanvallen uit tegen een vriend"
         }
       ]
     },
@@ -84,14 +84,14 @@
     }
   ],
   "kaart": {
-    "naam": "Flareon",
-    "pokemon": "flareon",
-    "set": "Rising Rivals",
-    "nummer": "19/111",
-    "jaar": "2009",
-    "zeldzaamheid": "Rare",
-    "over": "Deze Flareon heeft een bijzonder Poké-Power, 'Undevelop': hij kan terug-evolueren en zo terug naar je hand. Getekend door Midori Harada voor de Platinum-reeks.",
-    "afbeelding": "https://images.pokemontcg.io/pl2/19.png"
+    "naam": "Eevee",
+    "pokemon": "eevee",
+    "set": "151",
+    "nummer": "133/165",
+    "jaar": "2023",
+    "zeldzaamheid": "Common",
+    "over": "Getekend door Narumi Sato. Met de aanval 'Colorful Friends' zoekt Eevee drie Pokémon van verschillende types in je deck: een knipoog naar al zijn evoluties.",
+    "afbeelding": "https://images.pokemontcg.io/sv3pt5/133.png"
   },
   "gehad": {
     "quotes": [
@@ -140,11 +140,10 @@
       "A good idea is something that does not solve just one single problem, but rather can solve multiple problems at once.",
       "I don't like giving up on things, I am stubborn, if there's a problem I want to find an elegant solution.",
       "Everything I did as a kid is kind of rolled into one—that's what Pokémon is.",
-      "Every individual matters. Every individual has a role to play. Every individual makes a difference."
+      "Every individual matters. Every individual has a role to play. Every individual makes a difference.",
+      "You don't have to be a fantastic hero to do certain things – to compete. You can be just an ordinary chap, sufficiently motivated to reach challenging goals."
     ],
     "weetjes": [
-      "Tip: maak een aparte ruilmap — stop je dubbele kaarten erin, handig op de beurs",
-      "Weetje: Flareon wordt gloeiend heet — Pokédex: vóór een gevecht ruim 1.650 °F, zo'n 900 °C",
       "Weetje: vuur doet Flareon niets — met zijn vermogen Flash Fire wordt hij juist sterker van vuuraanvallen",
       "Tip: kijk onderaan de kaart — setsymbool en nummer vertellen precies welke Flareon je hebt",
       "Weetje: de Pyro-truc in Pokémon GO — noem Eevee 'Pyro' vóór het evolueren: dan wordt het een Flareon",
@@ -222,7 +221,9 @@
       "Weetje: wie heeft Flareon bedacht? — Game Freak-ontwerper Motofumi Fujiwara tekende hem voor de eerste games",
       "Tip: sleeve een topkaart meteen — schuif hem direct na het openen in een hoesje, vóór hij over tafel glijdt",
       "Weetje: Flareon is nummer 136 — in de Pokédex staat hij direct na Vaporeon (134) en Jolteon (135)",
-      "Tip: loop eerst een rondje over de beurs — bekijk alle tafels vóór je ruilt, dan weet je waar de mooiste Flareons liggen"
+      "Tip: loop eerst een rondje over de beurs — bekijk alle tafels vóór je ruilt, dan weet je waar de mooiste Flareons liggen",
+      "Weetje: Flareon slaat het hardst — basis-Attack 130: de hoogste van alle Eeveelutions (Leafeon: 110)",
+      "Tip: speel eens met je Flareons — bouw een simpel deckje en probeer zijn aanvallen uit tegen een vriend"
     ],
     "kaarten": [
       "Flareon ex – Prismatic Evolutions 146/131",
@@ -269,7 +270,8 @@
       "Sylveon ex – Surging Sparks 086/191",
       "Jolteon ☆ – EX Power Keepers 101/108",
       "Espeon VMAX – Fusion Strike 270/264",
-      "Flareon – Rising Rivals 19/111"
+      "Flareon – Rising Rivals 19/111",
+      "Eevee – 151 133/165"
     ]
   }
 }
