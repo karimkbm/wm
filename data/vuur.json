@@ -1,8 +1,8 @@
 {
-  "bijgewerkt": "29 dec 2026",
+  "bijgewerkt": "30 dec 2026",
   "quote": {
-    "tekst": "You don't have to be a fantastic hero to do certain things – to compete. You can be just an ordinary chap, sufficiently motivated to reach challenging goals.",
-    "wie": "Edmund Hillary, een van de eerste twee beklimmers van de Mount Everest (1953)"
+    "tekst": "When you're playing a point, it is the most important thing in the world. But when it's behind you, it's behind you.",
+    "wie": "Roger Federer, tenniskampioen, in zijn speech op Dartmouth College (2024)"
   },
   "aftellen": {
     "titel": "Flanders Card Expo",
@@ -58,12 +58,12 @@
       "id": "flareon",
       "items": [
         {
-          "titel": "Weetje: Flareon slaat het hardst",
-          "sub": "basis-Attack 130: de hoogste van alle Eeveelutions (Leafeon: 110)"
+          "titel": "Weetje: Flareon koelt af met zijn kraag",
+          "sub": "Pokédex (Silver, Violet): hij zet zijn pluizige nekkraag op tegen oververhitting"
         },
         {
-          "titel": "Tip: speel eens met je Flareons",
-          "sub": "bouw een simpel deckje en probeer zijn aanvallen uit tegen een vriend"
+          "titel": "Tip: zoek de letter onderaan je kaart",
+          "sub": "die 'regulation mark' laat zien of je Flareon mag meedoen in toernooien"
         }
       ]
     },
@@ -84,14 +84,14 @@
     }
   ],
   "kaart": {
-    "naam": "Eevee",
-    "pokemon": "eevee",
-    "set": "151",
-    "nummer": "133/165",
-    "jaar": "2023",
-    "zeldzaamheid": "Common",
-    "over": "Getekend door Narumi Sato. Met de aanval 'Colorful Friends' zoekt Eevee drie Pokémon van verschillende types in je deck: een knipoog naar al zijn evoluties.",
-    "afbeelding": "https://images.pokemontcg.io/sv3pt5/133.png"
+    "naam": "Vaporeon ☆",
+    "pokemon": "vaporeon",
+    "set": "EX Power Keepers",
+    "nummer": "102/108",
+    "jaar": "2007",
+    "zeldzaamheid": "Rare Holo ☆ (Gold Star)",
+    "over": "Een Gold Star-kaart: Vaporeon staat erop in zijn zeldzame shiny-kleuren. Gold Stars waren in hun tijd superzeldzaam in boosters, daarom zijn verzamelaars er gek op.",
+    "afbeelding": "https://images.pokemontcg.io/ex16/102.png"
   },
   "gehad": {
     "quotes": [
@@ -141,11 +141,10 @@
       "I don't like giving up on things, I am stubborn, if there's a problem I want to find an elegant solution.",
       "Everything I did as a kid is kind of rolled into one—that's what Pokémon is.",
       "Every individual matters. Every individual has a role to play. Every individual makes a difference.",
-      "You don't have to be a fantastic hero to do certain things – to compete. You can be just an ordinary chap, sufficiently motivated to reach challenging goals."
+      "You don't have to be a fantastic hero to do certain things – to compete. You can be just an ordinary chap, sufficiently motivated to reach challenging goals.",
+      "When you're playing a point, it is the most important thing in the world. But when it's behind you, it's behind you."
     ],
     "weetjes": [
-      "Weetje: vuur doet Flareon niets — met zijn vermogen Flash Fire wordt hij juist sterker van vuuraanvallen",
-      "Tip: kijk onderaan de kaart — setsymbool en nummer vertellen precies welke Flareon je hebt",
       "Weetje: de Pyro-truc in Pokémon GO — noem Eevee 'Pyro' vóór het evolueren: dan wordt het een Flareon",
       "Tip: gebruik toploaders — stevige hoesjes beschermen je mooiste Flareons tegen krasjes en knikjes",
       "Weetje: Flareon heeft een geheim vermogen — met Guts valt hij harder aan als hij vergiftigd of verlamd is",
@@ -223,7 +222,9 @@
       "Weetje: Flareon is nummer 136 — in de Pokédex staat hij direct na Vaporeon (134) en Jolteon (135)",
       "Tip: loop eerst een rondje over de beurs — bekijk alle tafels vóór je ruilt, dan weet je waar de mooiste Flareons liggen",
       "Weetje: Flareon slaat het hardst — basis-Attack 130: de hoogste van alle Eeveelutions (Leafeon: 110)",
-      "Tip: speel eens met je Flareons — bouw een simpel deckje en probeer zijn aanvallen uit tegen een vriend"
+      "Tip: speel eens met je Flareons — bouw een simpel deckje en probeer zijn aanvallen uit tegen een vriend",
+      "Weetje: Flareon koelt af met zijn kraag — Pokédex (Silver, Violet): hij zet zijn pluizige nekkraag op tegen oververhitting",
+      "Tip: zoek de letter onderaan je kaart — die 'regulation mark' laat zien of je Flareon mag meedoen in toernooien"
     ],
     "kaarten": [
       "Flareon ex – Prismatic Evolutions 146/131",
@@ -271,7 +272,8 @@
       "Jolteon ☆ – EX Power Keepers 101/108",
       "Espeon VMAX – Fusion Strike 270/264",
       "Flareon – Rising Rivals 19/111",
-      "Eevee – 151 133/165"
+      "Eevee – 151 133/165",
+      "Vaporeon ☆ – EX Power Keepers 102/108"
     ]
   }
 }
