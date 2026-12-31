@@ -1,8 +1,8 @@
 {
-  "bijgewerkt": "30 dec 2026",
+  "bijgewerkt": "31 dec 2026",
   "quote": {
-    "tekst": "When you're playing a point, it is the most important thing in the world. But when it's behind you, it's behind you.",
-    "wie": "Roger Federer, tenniskampioen, in zijn speech op Dartmouth College (2024)"
+    "tekst": "Such a huge part of skateboarding is trying something over and over until you land the trick.",
+    "wie": "Tony Hawk, skateboardlegende, in een interview met Sports Illustrated Kids"
   },
   "aftellen": {
     "titel": "Flanders Card Expo",
@@ -13,22 +13,40 @@
       "id": "tcg",
       "items": [
         {
+          "datum": "2027-01-15",
+          "tot": "2027-01-19",
+          "titel": "Valentine's Box",
+          "sub": "Valentijnsbox met boosters, rond Valentijnsdag"
+        },
+        {
           "datum": "2027-01-23",
+          "tot": "2027-01-31",
           "titel": "Prerelease Flowing Fists",
-          "sub": "Build & Battle-toernooien in de winkels",
-          "tot": "2027-01-31"
+          "sub": "Build & Battle-toernooien in de winkels"
         },
         {
           "datum": "2027-01-29",
           "tot": "2027-02-02",
           "titel": "Pokémon Day 2027 Collection",
-          "sub": "speciale box voor Pokémon Day"
+          "sub": "3 boosters, Pikachu-promo met stempel en munt"
+        },
+        {
+          "datum": "2027-01-29",
+          "tot": "2027-02-02",
+          "titel": "Wonderful Waters Mini Tins",
+          "sub": "mini-blikjes in 5 ontwerpen"
         },
         {
           "datum": "2027-02-06",
           "tot": "2027-02-10",
           "titel": "Flowing Fists: Mega Lucario Z ex",
           "sub": "eerste hoofdset van 2027 · nu op zaterdag"
+        },
+        {
+          "datum": "2027-02-12",
+          "tot": "2027-02-16",
+          "titel": "Mega Rayquaza ex Collection",
+          "sub": "Premium Tournament Collection"
         }
       ]
     },
@@ -58,12 +76,12 @@
       "id": "flareon",
       "items": [
         {
-          "titel": "Weetje: Flareon koelt af met zijn kraag",
-          "sub": "Pokédex (Silver, Violet): hij zet zijn pluizige nekkraag op tegen oververhitting"
+          "titel": "Weetje: Flareon houdt van vuuraanvallen",
+          "sub": "met zijn vermogen Flash Fire doet vuur hem niets en worden zijn vuuraanvallen sterker"
         },
         {
-          "titel": "Tip: zoek de letter onderaan je kaart",
-          "sub": "die 'regulation mark' laat zien of je Flareon mag meedoen in toernooien"
+          "titel": "Tip: kijk naar het setsymbool",
+          "sub": "het kleine plaatje bij het kaartnummer vertelt uit welke set je Flareon komt"
         }
       ]
     },
@@ -84,14 +102,14 @@
     }
   ],
   "kaart": {
-    "naam": "Vaporeon ☆",
-    "pokemon": "vaporeon",
-    "set": "EX Power Keepers",
-    "nummer": "102/108",
-    "jaar": "2007",
-    "zeldzaamheid": "Rare Holo ☆ (Gold Star)",
-    "over": "Een Gold Star-kaart: Vaporeon staat erop in zijn zeldzame shiny-kleuren. Gold Stars waren in hun tijd superzeldzaam in boosters, daarom zijn verzamelaars er gek op.",
-    "afbeelding": "https://images.pokemontcg.io/ex16/102.png"
+    "naam": "Flareon",
+    "pokemon": "flareon",
+    "set": "Dark Explorers",
+    "nummer": "12/108",
+    "jaar": "2012",
+    "zeldzaamheid": "Uncommon",
+    "over": "Getekend door Chiaki Suwama. Een speciale glanzende versie van deze kaart werd uitgedeeld aan spelers van de Winter Regional Championships 2012–2013.",
+    "afbeelding": "https://images.pokemontcg.io/bw5/12.png"
   },
   "gehad": {
     "quotes": [
@@ -142,11 +160,10 @@
       "Everything I did as a kid is kind of rolled into one—that's what Pokémon is.",
       "Every individual matters. Every individual has a role to play. Every individual makes a difference.",
       "You don't have to be a fantastic hero to do certain things – to compete. You can be just an ordinary chap, sufficiently motivated to reach challenging goals.",
-      "When you're playing a point, it is the most important thing in the world. But when it's behind you, it's behind you."
+      "When you're playing a point, it is the most important thing in the world. But when it's behind you, it's behind you.",
+      "Such a huge part of skateboarding is trying something over and over until you land the trick."
     ],
     "weetjes": [
-      "Weetje: de Pyro-truc in Pokémon GO — noem Eevee 'Pyro' vóór het evolueren: dan wordt het een Flareon",
-      "Tip: gebruik toploaders — stevige hoesjes beschermen je mooiste Flareons tegen krasjes en knikjes",
       "Weetje: Flareon heeft een geheim vermogen — met Guts valt hij harder aan als hij vergiftigd of verlamd is",
       "Tip: houd je kaarten uit de zon — zonlicht laat de kleuren van je Flareons langzaam vervagen",
       "Weetje: Flareon roostert zijn eten — Pokédex (Sun): hij blaast vuur op prooi en bessen tot ze gaar zijn",
@@ -224,7 +241,9 @@
       "Weetje: Flareon slaat het hardst — basis-Attack 130: de hoogste van alle Eeveelutions (Leafeon: 110)",
       "Tip: speel eens met je Flareons — bouw een simpel deckje en probeer zijn aanvallen uit tegen een vriend",
       "Weetje: Flareon koelt af met zijn kraag — Pokédex (Silver, Violet): hij zet zijn pluizige nekkraag op tegen oververhitting",
-      "Tip: zoek de letter onderaan je kaart — die 'regulation mark' laat zien of je Flareon mag meedoen in toernooien"
+      "Tip: zoek de letter onderaan je kaart — die 'regulation mark' laat zien of je Flareon mag meedoen in toernooien",
+      "Weetje: Flareon houdt van vuuraanvallen — met zijn vermogen Flash Fire doet vuur hem niets en worden zijn vuuraanvallen sterker",
+      "Tip: kijk naar het setsymbool — het kleine plaatje bij het kaartnummer vertelt uit welke set je Flareon komt"
     ],
     "kaarten": [
       "Flareon ex – Prismatic Evolutions 146/131",
@@ -273,7 +292,8 @@
       "Espeon VMAX – Fusion Strike 270/264",
       "Flareon – Rising Rivals 19/111",
       "Eevee – 151 133/165",
-      "Vaporeon ☆ – EX Power Keepers 102/108"
+      "Vaporeon ☆ – EX Power Keepers 102/108",
+      "Flareon – Dark Explorers 12/108"
     ]
   }
 }

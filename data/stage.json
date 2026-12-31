@@ -1,8 +1,8 @@
 {
-  "bijgewerkt": "30 dec 2026",
+  "bijgewerkt": "31 dec 2026",
   "quote": {
-    "tekst": "Going forward, I want to make more songs that can be a source of strength to someone.",
-    "wie": "Bang Chan (Stray Kids), interview met Sports Kyunghyang (2026)"
+    "tekst": "I think it's just as important to show the real version of myself off stage as it is to show a polished version on stage.",
+    "wie": "Yeonjun (TXT), interview met Wonderland Magazine (2026)"
   },
   "aftellen": {
     "titel": "MBC Gayo Daejejeon",
@@ -22,8 +22,10 @@
           "sub": "2 april 2027 in Etihad Arena, Abu Dhabi"
         },
         {
-          "titel": "Lee Know: soloalbum begin 2027",
-          "sub": "het Stray Kids-lid brengt een eigen album uit en ontmoet fans"
+          "datum": "2027-01-19",
+          "tot": "2027-01-23",
+          "titel": "Lee Know: soloalbum KNOW",
+          "sub": "titelnummer 'You or Nothing'; 'Phone Me' komt al op 12 jan"
         },
         {
           "titel": "ENHYPEN op festival Mad Cool 2027",
@@ -65,11 +67,6 @@
       "id": "tour",
       "items": [
         {
-          "datum": "2026-12-30",
-          "titel": "ENHYPEN · Chiba",
-          "sub": "Japan, COUNTDOWN JAPAN 26/27, Makuhari Messe"
-        },
-        {
           "datum": "2027-01-01",
           "tot": "2027-01-02",
           "titel": "Stray Kids · Seoul",
@@ -86,17 +83,17 @@
           "tot": "2027-01-22",
           "titel": "EVAN · Tokio",
           "sub": "Japan, Toyota Arena Tokyo"
+        },
+        {
+          "datum": "2027-01-23",
+          "titel": "ENHYPEN · Jakarta",
+          "sub": "Indonesië, BLOOD SAGA"
         }
       ]
     },
     {
       "id": "jarig",
       "items": [
-        {
-          "datum": "2027-01-15",
-          "titel": "EVAN",
-          "sub": "solo"
-        },
         {
           "datum": "2027-01-21",
           "titel": "Ohyul",
@@ -121,11 +118,11 @@
     }
   ],
   "nummer": {
-    "titel": "Hellevator",
-    "artiest": "Stray Kids",
-    "album": "Mixtape",
-    "jaar": "2017",
-    "over": "Over vastzitten in een donkere, moeilijke tijd en toch blijven klimmen naar je droom. Het nummer kwam uit tijdens hun survivalshow en is mede geschreven door 3RACHA."
+    "titel": "Ride the Vibe",
+    "artiest": "NEXZ",
+    "album": "Ride the Vibe (single album)",
+    "jaar": "2024",
+    "over": "Debuutnummer van NEXZ, een JYP-jongensgroep uit 2024 met zes Japanse leden en één Koreaan. Het nodigt je uit om mee te gaan op hun vibe: de spanning van een debuut, in hiphop met elektronica."
   },
   "gehad": {
     "quotes": [
@@ -201,7 +198,8 @@
       "I think we've been able to maintain an amazing team dynamic because everyone genuinely cares for one another.",
       "We have really tightened the bond that we have with each other; we are all the same blood.",
       "Whenever I'm doing the things I love, I try to be fully present in it.",
-      "Going forward, I want to make more songs that can be a source of strength to someone."
+      "Going forward, I want to make more songs that can be a source of strength to someone.",
+      "I think it's just as important to show the real version of myself off stage as it is to show a polished version on stage."
     ],
     "nummers": [
       "Masterpiece – LNGSHOT",
@@ -272,7 +270,8 @@
       "I AM – IVE",
       "LALALALA – Stray Kids",
       "FOREVER 1 – Girls' Generation",
-      "Hellevator – Stray Kids"
+      "Hellevator – Stray Kids",
+      "Ride the Vibe – NEXZ"
     ]
   }
 }
