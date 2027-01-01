@@ -1,8 +1,8 @@
 {
-  "bijgewerkt": "31 dec 2026",
+  "bijgewerkt": "1 jan 2027",
   "quote": {
-    "tekst": "Such a huge part of skateboarding is trying something over and over until you land the trick.",
-    "wie": "Tony Hawk, skateboardlegende, in een interview met Sports Illustrated Kids"
+    "tekst": "It's the job that's never started as takes longest to finish.",
+    "wie": "Sam Gamgee in The Lord of the Rings van J.R.R. Tolkien"
   },
   "aftellen": {
     "titel": "Flanders Card Expo",
@@ -76,12 +76,12 @@
       "id": "flareon",
       "items": [
         {
-          "titel": "Weetje: Flareon houdt van vuuraanvallen",
-          "sub": "met zijn vermogen Flash Fire doet vuur hem niets en worden zijn vuuraanvallen sterker"
+          "titel": "Weetje: noem Eevee 'Pyro' in Pokémon GO",
+          "sub": "dan wordt hij gegarandeerd Flareon; deze naamtruc werkt maar één keer"
         },
         {
-          "titel": "Tip: kijk naar het setsymbool",
-          "sub": "het kleine plaatje bij het kaartnummer vertelt uit welke set je Flareon komt"
+          "titel": "Tip: gebruik een toploader",
+          "sub": "een hard plastic hoesje over de sleeve houdt je mooiste Flareon recht"
         }
       ]
     },
@@ -102,14 +102,14 @@
     }
   ],
   "kaart": {
-    "naam": "Flareon",
-    "pokemon": "flareon",
-    "set": "Dark Explorers",
-    "nummer": "12/108",
-    "jaar": "2012",
-    "zeldzaamheid": "Uncommon",
-    "over": "Getekend door Chiaki Suwama. Een speciale glanzende versie van deze kaart werd uitgedeeld aan spelers van de Winter Regional Championships 2012–2013.",
-    "afbeelding": "https://images.pokemontcg.io/bw5/12.png"
+    "naam": "Glaceon V",
+    "pokemon": "glaceon",
+    "set": "Evolving Skies",
+    "nummer": "175/203",
+    "jaar": "2021",
+    "zeldzaamheid": "Ultra Rare (alternate full art)",
+    "over": "Een alternatieve full art uit Evolving Skies, de set waarin alle Eeveelutions als V of VMAX verschenen. Getekend door Narumi Sato; verzamelaars zoeken de hele reeks alt arts.",
+    "afbeelding": "https://images.pokemontcg.io/swsh7/175.png"
   },
   "gehad": {
     "quotes": [
@@ -161,11 +161,10 @@
       "Every individual matters. Every individual has a role to play. Every individual makes a difference.",
       "You don't have to be a fantastic hero to do certain things – to compete. You can be just an ordinary chap, sufficiently motivated to reach challenging goals.",
       "When you're playing a point, it is the most important thing in the world. But when it's behind you, it's behind you.",
-      "Such a huge part of skateboarding is trying something over and over until you land the trick."
+      "Such a huge part of skateboarding is trying something over and over until you land the trick.",
+      "It's the job that's never started as takes longest to finish."
     ],
     "weetjes": [
-      "Weetje: Flareon heeft een geheim vermogen — met Guts valt hij harder aan als hij vergiftigd of verlamd is",
-      "Tip: houd je kaarten uit de zon — zonlicht laat de kleuren van je Flareons langzaam vervagen",
       "Weetje: Flareon roostert zijn eten — Pokédex (Sun): hij blaast vuur op prooi en bessen tot ze gaar zijn",
       "Tip: pak je kaarten bij de randen — vingerafdrukken maken de glans van holo-Flareons dof",
       "Weetje: in Japan heet Flareon 'Booster' — ブースター: zo heet hij in de Japanse games en op Japanse kaarten",
@@ -243,7 +242,9 @@
       "Weetje: Flareon koelt af met zijn kraag — Pokédex (Silver, Violet): hij zet zijn pluizige nekkraag op tegen oververhitting",
       "Tip: zoek de letter onderaan je kaart — die 'regulation mark' laat zien of je Flareon mag meedoen in toernooien",
       "Weetje: Flareon houdt van vuuraanvallen — met zijn vermogen Flash Fire doet vuur hem niets en worden zijn vuuraanvallen sterker",
-      "Tip: kijk naar het setsymbool — het kleine plaatje bij het kaartnummer vertelt uit welke set je Flareon komt"
+      "Tip: kijk naar het setsymbool — het kleine plaatje bij het kaartnummer vertelt uit welke set je Flareon komt",
+      "Weetje: noem Eevee 'Pyro' in Pokémon GO — dan wordt hij gegarandeerd Flareon; deze naamtruc werkt maar één keer",
+      "Tip: gebruik een toploader — een hard plastic hoesje over de sleeve houdt je mooiste Flareon recht"
     ],
     "kaarten": [
       "Flareon ex – Prismatic Evolutions 146/131",
@@ -293,7 +294,8 @@
       "Flareon – Rising Rivals 19/111",
       "Eevee – 151 133/165",
       "Vaporeon ☆ – EX Power Keepers 102/108",
-      "Flareon – Dark Explorers 12/108"
+      "Flareon – Dark Explorers 12/108",
+      "Glaceon V – Evolving Skies 175/203"
     ]
   }
 }
